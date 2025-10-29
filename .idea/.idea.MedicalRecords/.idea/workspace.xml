@@ -8,18 +8,16 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="fc127a39-3e05-460a-b8b3-cc600144c9e2" name="Changes" comment="update angular to match">
+    <list default="true" id="fc127a39-3e05-460a-b8b3-cc600144c9e2" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.MedicalRecords/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.MedicalRecords/.idea/vcs.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.MedicalRecords/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.MedicalRecords/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/MedicalRecords/Program.cs" beforeDir="false" afterPath="$PROJECT_DIR$/MedicalRecords/Program.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/MedicalRecords.Test/MedicalRecords.Test.csproj" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/MedicalRecords.Test/PatientRepositoryTests.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/MedicalRecords.sln" beforeDir="false" afterPath="$PROJECT_DIR$/MedicalRecords.sln" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/MedicalRecords.sln.DotSettings.user" beforeDir="false" afterPath="$PROJECT_DIR$/MedicalRecords.sln.DotSettings.user" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/patient-portal/src/app/app-routing.module.ts" beforeDir="false" afterPath="$PROJECT_DIR$/patient-portal/src/app/app-routing.module.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/patient-portal/src/app/patients/patient-detail/patient-detail.component.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/patient-portal/src/app/patients/patient-detail/patient-detail.component.scss" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/patient-portal/src/app/patients/patient-detail/patient-detail.component.spec.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/patient-portal/src/app/patients/patient-detail/patient-detail.component.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/patient-portal/src/app/patients/patient-list/patient-list.component.html" beforeDir="false" afterPath="$PROJECT_DIR$/patient-portal/src/app/patients/patient-list/patient-list.component.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/patient-portal/src/app/patients/patient-list/patient-list.component.ts" beforeDir="false" afterPath="$PROJECT_DIR$/patient-portal/src/app/patients/patient-list/patient-list.component.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/patient-portal/src/app/patients/patient.service.ts" beforeDir="false" afterPath="$PROJECT_DIR$/patient-portal/src/app/patients/patient.service.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/patient-portal/src/app/patients/patients.module.ts" beforeDir="false" afterPath="$PROJECT_DIR$/patient-portal/src/app/patients/patients.module.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/patient-portal/src/app/app.component.html" beforeDir="false" afterPath="$PROJECT_DIR$/patient-portal/src/app/app.component.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/patient-portal/src/app/app.module.ts" beforeDir="false" afterPath="$PROJECT_DIR$/patient-portal/src/app/app.module.ts" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -80,22 +78,22 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    ".NET Launch Settings Profile.MedicalRecords: http.executor": "Run",
-    "Attach to Process.1279:dotnet.executor": "Debug",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "master",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "ts.external.directory.path": "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/patient-portal/node_modules/typescript/lib",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;.NET Launch Settings Profile.MedicalRecords: http.executor&quot;: &quot;Run&quot;,
+    &quot;Attach to Process.1279:dotnet.executor&quot;: &quot;Debug&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;/Users/soaadabdelaziz/RiderProjects/MedicalRecords/patient-portal/node_modules/typescript/lib&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RunManager" selected=".NET Launch Settings Profile.MedicalRecords: http">
     <configuration name="MedicalRecords: http" type="LaunchSettings" factoryName=".NET Launch Settings Profile">
       <option name="LAUNCH_PROFILE_PROJECT_FILE_PATH" value="$PROJECT_DIR$/MedicalRecords/MedicalRecords.csproj" />
@@ -137,7 +135,8 @@
       <option name="presentableId" value="Default" />
       <updated>1748816672792</updated>
       <workItem from="1748816673847" duration="4412000" />
-      <workItem from="1748860580525" duration="32823000" />
+      <workItem from="1748860580525" duration="37962000" />
+      <workItem from="1761661660957" duration="568000" />
     </task>
     <task id="LOCAL-00001" summary="Adding first API with its all layers-Clean Architecture">
       <option name="closed" value="true" />
@@ -227,7 +226,39 @@
       <option name="project" value="LOCAL" />
       <updated>1748973129717</updated>
     </task>
-    <option name="localTasksCounter" value="12" />
+    <task id="LOCAL-00012" summary="all updates for viewing medical records">
+      <option name="closed" value="true" />
+      <created>1748990334371</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1748990334371</updated>
+    </task>
+    <task id="LOCAL-00013" summary="add changes">
+      <option name="closed" value="true" />
+      <created>1748990383156</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1748990383156</updated>
+    </task>
+    <task id="LOCAL-00014" summary="adding test">
+      <option name="closed" value="true" />
+      <created>1748994597421</created>
+      <option name="number" value="00014" />
+      <option name="presentableId" value="LOCAL-00014" />
+      <option name="project" value="LOCAL" />
+      <updated>1748994597421</updated>
+    </task>
+    <task id="LOCAL-00015" summary="adding .csproj">
+      <option name="closed" value="true" />
+      <created>1748994619174</created>
+      <option name="number" value="00015" />
+      <option name="presentableId" value="LOCAL-00015" />
+      <option name="project" value="LOCAL" />
+      <updated>1748994619174</updated>
+    </task>
+    <option name="localTasksCounter" value="16" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -248,7 +279,11 @@
     <MESSAGE value="updates in FE to up" />
     <MESSAGE value="add authentication and return for patients" />
     <MESSAGE value="update angular to match" />
-    <option name="LAST_COMMIT_MESSAGE" value="update angular to match" />
+    <MESSAGE value="all updates for viewing medical records" />
+    <MESSAGE value="add changes" />
+    <MESSAGE value="adding test" />
+    <MESSAGE value="adding .csproj" />
+    <option name="LAST_COMMIT_MESSAGE" value="adding .csproj" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

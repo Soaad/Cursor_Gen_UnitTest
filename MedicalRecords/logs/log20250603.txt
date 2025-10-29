@@ -1,0 +1,1128 @@
+2025-06-03 00:05:35 [Information] Application is shutting down...
+2025-06-03 00:06:09 [Information] User profile is available. Using '"/Users/soaadabdelaziz/.aspnet/DataProtection-Keys"' as key repository; keys will not be encrypted at rest.
+2025-06-03 00:06:09 [Warning] The WebRootPath was not found: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/wwwroot". Static files may be unavailable.
+2025-06-03 00:06:09 [Information] Now listening on: "http://localhost:5169"
+2025-06-03 00:06:09 [Information] Application started. Press Ctrl+C to shut down.
+2025-06-03 00:06:09 [Information] Hosting environment: "Development"
+2025-06-03 00:06:09 [Information] Content root path: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords"
+2025-06-03 00:06:09 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - null null
+2025-06-03 00:06:09 [Warning] Failed to determine the https port for redirect.
+2025-06-03 00:06:09 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - 404 0 null 39.8153ms
+2025-06-03 00:06:09 [Information] Request reached the end of the middleware pipeline without being handled by application code. Request path: "GET" "http"://"localhost:5169""""/", Response status code: 404
+2025-06-03 00:06:16 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/index.html""" - null null
+2025-06-03 00:06:16 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/index.html""" - 200 null "text/html;charset=utf-8" 37.7095ms
+2025-06-03 00:06:16 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/v1/swagger.json""" - null null
+2025-06-03 00:06:16 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/v1/swagger.json""" - 200 null "application/json;charset=utf-8" 56.5373ms
+2025-06-03 00:06:32 [Information] Request starting "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Auth/token""" - "application/json" 51
+2025-06-03 00:06:32 [Information] CORS policy execution successful.
+2025-06-03 00:06:32 [Information] Executing endpoint '"MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)"'
+2025-06-03 00:06:32 [Information] Route matched with "{action = \"GenerateToken\", controller = \"Auth\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult GenerateToken(MedicalRecords.Domain.Models.UserLogin)" on controller "MedicalRecords.API.Controllers.AuthController" ("MedicalRecords").
+2025-06-03 00:06:32 [Information] Executing action method "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)" - Validation state: Valid
+2025-06-03 00:06:32 [Information] Executed action method "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 13.2732ms.
+2025-06-03 00:06:32 [Information] Executing "OkObjectResult", writing value of type '"<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]"'.
+2025-06-03 00:06:32 [Information] Executed action "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)" in 40.3232ms
+2025-06-03 00:06:32 [Information] Executed endpoint '"MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)"'
+2025-06-03 00:06:32 [Information] Request finished "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Auth/token""" - 200 null "application/json; charset=utf-8" 62.7485ms
+2025-06-03 00:08:26 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 00:08:26 [Information] Authorization failed. "These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user."
+2025-06-03 00:08:26 [Information] AuthenticationScheme: "Bearer" was challenged.
+2025-06-03 00:08:26 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 401 0 null 10.8041ms
+2025-06-03 00:12:14 [Information] Application is shutting down...
+2025-06-03 00:12:19 [Information] User profile is available. Using '"/Users/soaadabdelaziz/.aspnet/DataProtection-Keys"' as key repository; keys will not be encrypted at rest.
+2025-06-03 00:12:19 [Warning] The WebRootPath was not found: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/wwwroot". Static files may be unavailable.
+2025-06-03 00:12:19 [Information] Now listening on: "http://localhost:5169"
+2025-06-03 00:12:19 [Information] Application started. Press Ctrl+C to shut down.
+2025-06-03 00:12:19 [Information] Hosting environment: "Development"
+2025-06-03 00:12:19 [Information] Content root path: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords"
+2025-06-03 00:12:19 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - null null
+2025-06-03 00:12:20 [Warning] Failed to determine the https port for redirect.
+2025-06-03 00:12:20 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - 404 0 null 84.8227ms
+2025-06-03 00:12:20 [Information] Request reached the end of the middleware pipeline without being handled by application code. Request path: "GET" "http"://"localhost:5169""""/", Response status code: 404
+2025-06-03 00:12:28 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/index.html""" - null null
+2025-06-03 00:12:28 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/index.html""" - 200 null "text/html;charset=utf-8" 45.7119ms
+2025-06-03 00:12:28 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/v1/swagger.json""" - null null
+2025-06-03 00:12:28 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/v1/swagger.json""" - 200 null "application/json;charset=utf-8" 50.1022ms
+2025-06-03 00:12:44 [Information] Request starting "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Auth/token""" - "application/json" 51
+2025-06-03 00:12:44 [Information] CORS policy execution successful.
+2025-06-03 00:12:44 [Information] Executing endpoint '"MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)"'
+2025-06-03 00:12:44 [Information] Route matched with "{action = \"GenerateToken\", controller = \"Auth\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult GenerateToken(MedicalRecords.Domain.Models.UserLogin)" on controller "MedicalRecords.API.Controllers.AuthController" ("MedicalRecords").
+2025-06-03 00:12:44 [Information] Executing action method "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)" - Validation state: Valid
+2025-06-03 00:12:44 [Information] Executed action method "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 13.9923ms.
+2025-06-03 00:12:44 [Information] Executing "OkObjectResult", writing value of type '"<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]"'.
+2025-06-03 00:12:44 [Information] Executed action "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)" in 42.4405ms
+2025-06-03 00:12:44 [Information] Executed endpoint '"MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)"'
+2025-06-03 00:12:44 [Information] Request finished "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Auth/token""" - 200 null "application/json; charset=utf-8" 61.1207ms
+2025-06-03 00:13:28 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 00:13:28 [Information] Authorization failed. "These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user."
+2025-06-03 00:13:28 [Information] AuthenticationScheme: "Bearer" was challenged.
+2025-06-03 00:13:28 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 401 0 null 10.6714ms
+2025-06-03 00:21:08 [Information] Application is shutting down...
+2025-06-03 00:21:55 [Information] User profile is available. Using '"/Users/soaadabdelaziz/.aspnet/DataProtection-Keys"' as key repository; keys will not be encrypted at rest.
+2025-06-03 00:21:55 [Warning] The WebRootPath was not found: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/wwwroot". Static files may be unavailable.
+2025-06-03 00:21:55 [Information] Now listening on: "http://localhost:5169"
+2025-06-03 00:21:55 [Information] Application started. Press Ctrl+C to shut down.
+2025-06-03 00:21:55 [Information] Hosting environment: "Development"
+2025-06-03 00:21:55 [Information] Content root path: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords"
+2025-06-03 00:21:55 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - null null
+2025-06-03 00:21:55 [Warning] Failed to determine the https port for redirect.
+2025-06-03 00:21:55 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - 404 0 null 49.3916ms
+2025-06-03 00:21:55 [Information] Request reached the end of the middleware pipeline without being handled by application code. Request path: "GET" "http"://"localhost:5169""""/", Response status code: 404
+2025-06-03 00:22:00 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/index.html""" - null null
+2025-06-03 00:22:00 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/index.html""" - 200 null "text/html;charset=utf-8" 42.5453ms
+2025-06-03 00:22:01 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/v1/swagger.json""" - null null
+2025-06-03 00:22:01 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/v1/swagger.json""" - 200 null "application/json;charset=utf-8" 53.3581ms
+2025-06-03 00:22:07 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 00:22:07 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 00:22:07 [Information] Route matched with "{action = \"GetAll\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll()" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 00:22:07 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" - Validation state: Valid
+2025-06-03 00:22:07 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 16.135ms.
+2025-06-03 00:22:07 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[MedicalRecords.Domain.Models.Patient, MedicalRecords, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2025-06-03 00:22:07 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" in 67.86ms
+2025-06-03 00:22:07 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 00:22:07 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 200 null "application/json; charset=utf-8" 83.395ms
+2025-06-03 00:23:10 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/medicalrecords/5afbd0fd-0760-4f03-8138-6f6ff8df5288""" - null null
+2025-06-03 00:23:10 [Information] Executing endpoint '"HTTP: GET /medicalrecords/{patientId}"'
+2025-06-03 00:23:10 [Information] Setting HTTP status code 404.
+2025-06-03 00:23:10 [Information] Executed endpoint '"HTTP: GET /medicalrecords/{patientId}"'
+2025-06-03 00:23:10 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/medicalrecords/5afbd0fd-0760-4f03-8138-6f6ff8df5288""" - 404 0 null 11.5368ms
+2025-06-03 00:23:53 [Information] Request starting "HTTP/1.1" "POST" "http"://"localhost:5169""""/medicalrecords""" - "application/json" 146
+2025-06-03 00:23:53 [Information] CORS policy execution successful.
+2025-06-03 00:23:53 [Information] Executing endpoint '"HTTP: POST /medicalrecords"'
+2025-06-03 00:23:53 [Information] Setting HTTP status code 200.
+2025-06-03 00:23:53 [Information] Writing value of type '"MedicalRecord"' as Json.
+2025-06-03 00:23:53 [Information] Executed endpoint '"HTTP: POST /medicalrecords"'
+2025-06-03 00:23:53 [Information] Request finished "HTTP/1.1" "POST" "http"://"localhost:5169""""/medicalrecords""" - 200 null "application/json; charset=utf-8" 9.5025ms
+2025-06-03 00:24:04 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/medicalrecords/5afbd0fd-0760-4f03-8138-6f6ff8df5288""" - null null
+2025-06-03 00:24:04 [Information] Executing endpoint '"HTTP: GET /medicalrecords/{patientId}"'
+2025-06-03 00:24:04 [Information] Setting HTTP status code 200.
+2025-06-03 00:24:04 [Information] Writing value of type '"MedicalRecord"' as Json.
+2025-06-03 00:24:04 [Information] Executed endpoint '"HTTP: GET /medicalrecords/{patientId}"'
+2025-06-03 00:24:04 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/medicalrecords/5afbd0fd-0760-4f03-8138-6f6ff8df5288""" - 200 null "application/json; charset=utf-8" 1.1995ms
+2025-06-03 00:24:10 [Information] Application is shutting down...
+2025-06-03 12:27:31 [Information] User profile is available. Using '"/Users/soaadabdelaziz/.aspnet/DataProtection-Keys"' as key repository; keys will not be encrypted at rest.
+2025-06-03 12:27:31 [Warning] The WebRootPath was not found: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/wwwroot". Static files may be unavailable.
+2025-06-03 12:27:31 [Information] Now listening on: "http://localhost:5169"
+2025-06-03 12:27:31 [Information] Application started. Press Ctrl+C to shut down.
+2025-06-03 12:27:31 [Information] Hosting environment: "Development"
+2025-06-03 12:27:31 [Information] Content root path: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords"
+2025-06-03 12:27:32 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - null null
+2025-06-03 12:27:32 [Warning] Failed to determine the https port for redirect.
+2025-06-03 12:27:32 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - 404 0 null 69.7297ms
+2025-06-03 12:27:32 [Information] Request reached the end of the middleware pipeline without being handled by application code. Request path: "GET" "http"://"localhost:5169""""/", Response status code: 404
+2025-06-03 15:10:27 [Information] Application is shutting down...
+2025-06-03 15:10:29 [Information] User profile is available. Using '"/Users/soaadabdelaziz/.aspnet/DataProtection-Keys"' as key repository; keys will not be encrypted at rest.
+2025-06-03 15:10:29 [Warning] The WebRootPath was not found: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/wwwroot". Static files may be unavailable.
+2025-06-03 15:10:29 [Information] Now listening on: "http://localhost:5169"
+2025-06-03 15:10:29 [Information] Application started. Press Ctrl+C to shut down.
+2025-06-03 15:10:29 [Information] Hosting environment: "Development"
+2025-06-03 15:10:29 [Information] Content root path: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords"
+2025-06-03 15:10:29 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - null null
+2025-06-03 15:10:29 [Warning] Failed to determine the https port for redirect.
+2025-06-03 15:10:29 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - 404 0 null 43.4923ms
+2025-06-03 15:10:29 [Information] Request reached the end of the middleware pipeline without being handled by application code. Request path: "GET" "http"://"localhost:5169""""/", Response status code: 404
+2025-06-03 15:10:34 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/index.html""" - null null
+2025-06-03 15:10:34 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/index.html""" - 200 null "text/html;charset=utf-8" 44.8295ms
+2025-06-03 15:10:34 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/v1/swagger.json""" - null null
+2025-06-03 15:10:34 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/v1/swagger.json""" - 200 null "application/json;charset=utf-8" 50.1334ms
+2025-06-03 17:32:35 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Auth/token""" - null null
+2025-06-03 17:32:35 [Information] CORS policy execution successful.
+2025-06-03 17:32:35 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Auth/token""" - 204 null null 8.2174ms
+2025-06-03 17:32:35 [Information] Request starting "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Auth/token""" - "application/json" 42
+2025-06-03 17:32:35 [Information] CORS policy execution successful.
+2025-06-03 17:32:35 [Information] Executing endpoint '"MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)"'
+2025-06-03 17:32:35 [Information] Route matched with "{action = \"GenerateToken\", controller = \"Auth\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult GenerateToken(MedicalRecords.Domain.Models.UserLogin)" on controller "MedicalRecords.API.Controllers.AuthController" ("MedicalRecords").
+2025-06-03 17:32:35 [Information] Executing action method "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)" - Validation state: Valid
+2025-06-03 17:32:35 [Information] Executed action method "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 12.3203ms.
+2025-06-03 17:32:35 [Information] Executing "OkObjectResult", writing value of type '"<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]"'.
+2025-06-03 17:32:35 [Information] Executed action "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)" in 36.2736ms
+2025-06-03 17:32:35 [Information] Executed endpoint '"MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)"'
+2025-06-03 17:32:35 [Information] Request finished "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Auth/token""" - 200 null "application/json; charset=utf-8" 54.8539ms
+2025-06-03 17:32:35 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 17:32:35 [Information] CORS policy execution successful.
+2025-06-03 17:32:35 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - 204 null null 0.1571ms
+2025-06-03 17:32:35 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 17:32:35 [Information] CORS policy execution successful.
+2025-06-03 17:32:35 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 17:32:35 [Information] Route matched with "{action = \"GetAll\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll()" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 17:32:35 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" - Validation state: Valid
+2025-06-03 17:32:35 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 13.2261ms.
+2025-06-03 17:32:35 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[MedicalRecords.Domain.Models.Patient, MedicalRecords, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2025-06-03 17:32:35 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" in 58.2336ms
+2025-06-03 17:32:35 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 17:32:35 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 200 null "application/json; charset=utf-8" 88.2054ms
+2025-06-03 17:57:13 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 17:57:13 [Information] CORS policy execution successful.
+2025-06-03 17:57:13 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - 204 null null 3.5352ms
+2025-06-03 17:57:13 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 17:57:13 [Information] CORS policy execution successful.
+2025-06-03 17:57:13 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 17:57:13 [Information] Route matched with "{action = \"GetAll\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll()" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 17:57:13 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" - Validation state: Valid
+2025-06-03 17:57:13 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 1.7848ms.
+2025-06-03 17:57:13 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[MedicalRecords.Domain.Models.Patient, MedicalRecords, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2025-06-03 17:57:13 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" in 6.276ms
+2025-06-03 17:57:13 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 17:57:13 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 200 null "application/json; charset=utf-8" 9.7456ms
+2025-06-03 17:57:39 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 17:57:39 [Information] CORS policy execution successful.
+2025-06-03 17:57:39 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - 204 null null 0.5474ms
+2025-06-03 17:57:39 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 17:57:39 [Information] CORS policy execution successful.
+2025-06-03 17:57:39 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 17:57:39 [Information] Route matched with "{action = \"GetAll\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll()" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 17:57:39 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" - Validation state: Valid
+2025-06-03 17:57:39 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 0.4241ms.
+2025-06-03 17:57:39 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[MedicalRecords.Domain.Models.Patient, MedicalRecords, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2025-06-03 17:57:39 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" in 2.8424ms
+2025-06-03 17:57:39 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 17:57:39 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 200 null "application/json; charset=utf-8" 3.6873ms
+2025-06-03 17:58:09 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 17:58:09 [Information] CORS policy execution successful.
+2025-06-03 17:58:09 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - 204 null null 0.9315ms
+2025-06-03 17:58:09 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 17:58:09 [Information] CORS policy execution successful.
+2025-06-03 17:58:09 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 17:58:09 [Information] Route matched with "{action = \"GetAll\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll()" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 17:58:09 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" - Validation state: Valid
+2025-06-03 17:58:09 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 0.2453ms.
+2025-06-03 17:58:09 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[MedicalRecords.Domain.Models.Patient, MedicalRecords, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2025-06-03 17:58:09 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" in 1.1187ms
+2025-06-03 17:58:09 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 17:58:09 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 200 null "application/json; charset=utf-8" 2.3032ms
+2025-06-03 17:58:20 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 17:58:20 [Information] CORS policy execution successful.
+2025-06-03 17:58:20 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - 204 null null 0.6212ms
+2025-06-03 17:58:20 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 17:58:20 [Information] CORS policy execution successful.
+2025-06-03 17:58:20 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 17:58:20 [Information] Route matched with "{action = \"GetAll\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll()" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 17:58:20 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" - Validation state: Valid
+2025-06-03 17:58:20 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 0.3045ms.
+2025-06-03 17:58:20 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[MedicalRecords.Domain.Models.Patient, MedicalRecords, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2025-06-03 17:58:20 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" in 0.7515ms
+2025-06-03 17:58:20 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 17:58:20 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 200 null "application/json; charset=utf-8" 1.1284ms
+2025-06-03 18:00:20 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 18:00:20 [Information] CORS policy execution successful.
+2025-06-03 18:00:20 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - 204 null null 1.4849ms
+2025-06-03 18:00:20 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 18:00:20 [Information] CORS policy execution successful.
+2025-06-03 18:00:20 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 18:00:20 [Information] Route matched with "{action = \"GetAll\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll()" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 18:00:20 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" - Validation state: Valid
+2025-06-03 18:00:20 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 0.9576ms.
+2025-06-03 18:00:20 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[MedicalRecords.Domain.Models.Patient, MedicalRecords, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2025-06-03 18:00:20 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" in 6.4707ms
+2025-06-03 18:00:20 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 18:00:20 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 200 null "application/json; charset=utf-8" 11.0181ms
+2025-06-03 18:04:50 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 18:04:50 [Information] CORS policy execution successful.
+2025-06-03 18:04:50 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - 204 null null 1.2939ms
+2025-06-03 18:04:50 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 18:04:50 [Information] CORS policy execution successful.
+2025-06-03 18:04:50 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 18:04:50 [Information] Route matched with "{action = \"GetAll\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll()" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 18:04:50 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" - Validation state: Valid
+2025-06-03 18:04:50 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 0.2979ms.
+2025-06-03 18:04:50 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[MedicalRecords.Domain.Models.Patient, MedicalRecords, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2025-06-03 18:04:50 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" in 1.1832ms
+2025-06-03 18:04:50 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 18:04:50 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 200 null "application/json; charset=utf-8" 2.1927ms
+2025-06-03 18:15:17 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Auth/token""" - null null
+2025-06-03 18:15:17 [Information] CORS policy execution successful.
+2025-06-03 18:15:17 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Auth/token""" - 204 null null 2.4431ms
+2025-06-03 18:15:17 [Information] Request starting "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Auth/token""" - "application/json" 42
+2025-06-03 18:15:17 [Information] CORS policy execution successful.
+2025-06-03 18:15:17 [Information] Executing endpoint '"MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)"'
+2025-06-03 18:15:17 [Information] Route matched with "{action = \"GenerateToken\", controller = \"Auth\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult GenerateToken(MedicalRecords.Domain.Models.UserLogin)" on controller "MedicalRecords.API.Controllers.AuthController" ("MedicalRecords").
+2025-06-03 18:15:17 [Information] Executing action method "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)" - Validation state: Valid
+2025-06-03 18:15:17 [Information] Executed action method "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 0.328ms.
+2025-06-03 18:15:17 [Information] Executing "OkObjectResult", writing value of type '"<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]"'.
+2025-06-03 18:15:17 [Information] Executed action "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)" in 3.0449ms
+2025-06-03 18:15:17 [Information] Executed endpoint '"MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)"'
+2025-06-03 18:15:17 [Information] Request finished "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Auth/token""" - 200 null "application/json; charset=utf-8" 5.0949ms
+2025-06-03 18:15:17 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 18:15:17 [Information] CORS policy execution successful.
+2025-06-03 18:15:17 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - 204 null null 0.2325ms
+2025-06-03 18:15:17 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 18:15:17 [Information] CORS policy execution successful.
+2025-06-03 18:15:17 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 18:15:17 [Information] Route matched with "{action = \"GetAll\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll()" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 18:15:17 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" - Validation state: Valid
+2025-06-03 18:15:17 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 0.5407ms.
+2025-06-03 18:15:17 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[MedicalRecords.Domain.Models.Patient, MedicalRecords, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2025-06-03 18:15:17 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" in 2.4883ms
+2025-06-03 18:15:17 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 18:15:17 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 200 null "application/json; charset=utf-8" 3.6572ms
+2025-06-03 18:18:10 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 18:18:10 [Information] CORS policy execution successful.
+2025-06-03 18:18:10 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - 204 null null 0.806ms
+2025-06-03 18:18:10 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 18:18:10 [Information] CORS policy execution successful.
+2025-06-03 18:18:10 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 18:18:10 [Information] Route matched with "{action = \"GetAll\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll()" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 18:18:10 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" - Validation state: Valid
+2025-06-03 18:18:10 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 0.261ms.
+2025-06-03 18:18:10 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[MedicalRecords.Domain.Models.Patient, MedicalRecords, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2025-06-03 18:18:10 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" in 1.1284ms
+2025-06-03 18:18:10 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 18:18:10 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 200 null "application/json; charset=utf-8" 1.7291ms
+2025-06-03 18:18:23 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Auth/token""" - null null
+2025-06-03 18:18:23 [Information] CORS policy execution successful.
+2025-06-03 18:18:23 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Auth/token""" - 204 null null 0.5058ms
+2025-06-03 18:18:23 [Information] Request starting "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Auth/token""" - "application/json" 42
+2025-06-03 18:18:23 [Information] CORS policy execution successful.
+2025-06-03 18:18:23 [Information] Executing endpoint '"MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)"'
+2025-06-03 18:18:23 [Information] Route matched with "{action = \"GenerateToken\", controller = \"Auth\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult GenerateToken(MedicalRecords.Domain.Models.UserLogin)" on controller "MedicalRecords.API.Controllers.AuthController" ("MedicalRecords").
+2025-06-03 18:18:23 [Information] Executing action method "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)" - Validation state: Valid
+2025-06-03 18:18:23 [Information] Executed action method "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 0.0764ms.
+2025-06-03 18:18:23 [Information] Executing "OkObjectResult", writing value of type '"<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]"'.
+2025-06-03 18:18:23 [Information] Executed action "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)" in 0.5388ms
+2025-06-03 18:18:23 [Information] Executed endpoint '"MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)"'
+2025-06-03 18:18:23 [Information] Request finished "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Auth/token""" - 200 null "application/json; charset=utf-8" 1.014ms
+2025-06-03 18:18:23 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 18:18:23 [Information] CORS policy execution successful.
+2025-06-03 18:18:23 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - 204 null null 0.3335ms
+2025-06-03 18:18:23 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 18:18:23 [Information] CORS policy execution successful.
+2025-06-03 18:18:23 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 18:18:23 [Information] Route matched with "{action = \"GetAll\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll()" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 18:18:23 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" - Validation state: Valid
+2025-06-03 18:18:23 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 0.2063ms.
+2025-06-03 18:18:23 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[MedicalRecords.Domain.Models.Patient, MedicalRecords, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2025-06-03 18:18:23 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" in 0.9976ms
+2025-06-03 18:18:23 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 18:18:23 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 200 null "application/json; charset=utf-8" 1.8559ms
+2025-06-03 18:19:19 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Auth/token""" - null null
+2025-06-03 18:19:19 [Information] CORS policy execution successful.
+2025-06-03 18:19:19 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Auth/token""" - 204 null null 1.1844ms
+2025-06-03 18:19:19 [Information] Request starting "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Auth/token""" - "application/json" 42
+2025-06-03 18:19:19 [Information] CORS policy execution successful.
+2025-06-03 18:19:19 [Information] Executing endpoint '"MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)"'
+2025-06-03 18:19:19 [Information] Route matched with "{action = \"GenerateToken\", controller = \"Auth\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult GenerateToken(MedicalRecords.Domain.Models.UserLogin)" on controller "MedicalRecords.API.Controllers.AuthController" ("MedicalRecords").
+2025-06-03 18:19:19 [Information] Executing action method "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)" - Validation state: Valid
+2025-06-03 18:19:19 [Information] Executed action method "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 0.3359ms.
+2025-06-03 18:19:19 [Information] Executing "OkObjectResult", writing value of type '"<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]"'.
+2025-06-03 18:19:19 [Information] Executed action "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)" in 1.3842ms
+2025-06-03 18:19:19 [Information] Executed endpoint '"MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)"'
+2025-06-03 18:19:19 [Information] Request finished "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Auth/token""" - 200 null "application/json; charset=utf-8" 2.6505ms
+2025-06-03 18:19:19 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 18:19:19 [Information] CORS policy execution successful.
+2025-06-03 18:19:19 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - 204 null null 0.2155ms
+2025-06-03 18:19:19 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 18:19:19 [Information] CORS policy execution successful.
+2025-06-03 18:19:19 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 18:19:19 [Information] Route matched with "{action = \"GetAll\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll()" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 18:19:19 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" - Validation state: Valid
+2025-06-03 18:19:19 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 0.2579ms.
+2025-06-03 18:19:19 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[MedicalRecords.Domain.Models.Patient, MedicalRecords, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2025-06-03 18:19:19 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" in 0.9663ms
+2025-06-03 18:19:19 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 18:19:19 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 200 null "application/json; charset=utf-8" 1.5518ms
+2025-06-03 18:46:51 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 18:46:51 [Information] CORS policy execution successful.
+2025-06-03 18:46:51 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - 204 null null 1.76ms
+2025-06-03 18:46:51 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 18:46:51 [Information] CORS policy execution successful.
+2025-06-03 18:46:51 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 18:46:51 [Information] Route matched with "{action = \"GetAll\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll()" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 18:46:51 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" - Validation state: Valid
+2025-06-03 18:46:51 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 0.9042ms.
+2025-06-03 18:46:51 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[MedicalRecords.Domain.Models.Patient, MedicalRecords, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2025-06-03 18:46:51 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" in 5.5575ms
+2025-06-03 18:46:51 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 18:46:51 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 200 null "application/json; charset=utf-8" 9.2314ms
+2025-06-03 18:47:23 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 18:47:23 [Information] CORS policy execution successful.
+2025-06-03 18:47:23 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - 204 null null 0.7943ms
+2025-06-03 18:47:23 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 18:47:23 [Information] CORS policy execution successful.
+2025-06-03 18:47:23 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 18:47:23 [Information] Route matched with "{action = \"GetAll\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll()" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 18:47:23 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" - Validation state: Valid
+2025-06-03 18:47:23 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 0.2181ms.
+2025-06-03 18:47:23 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[MedicalRecords.Domain.Models.Patient, MedicalRecords, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2025-06-03 18:47:23 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" in 7.0905ms
+2025-06-03 18:47:23 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 18:47:23 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 200 null "application/json; charset=utf-8" 13.0975ms
+2025-06-03 18:47:28 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 18:47:28 [Information] CORS policy execution successful.
+2025-06-03 18:47:28 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 18:47:28 [Information] Route matched with "{action = \"GetAll\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll()" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 18:47:28 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" - Validation state: Valid
+2025-06-03 18:47:28 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 0.2392ms.
+2025-06-03 18:47:28 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[MedicalRecords.Domain.Models.Patient, MedicalRecords, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2025-06-03 18:47:28 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" in 1.0194ms
+2025-06-03 18:47:28 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 18:47:28 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 200 null "application/json; charset=utf-8" 3.0592ms
+2025-06-03 18:55:52 [Information] Application is shutting down...
+2025-06-03 18:55:59 [Information] User profile is available. Using '"/Users/soaadabdelaziz/.aspnet/DataProtection-Keys"' as key repository; keys will not be encrypted at rest.
+2025-06-03 18:55:59 [Warning] The WebRootPath was not found: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/wwwroot". Static files may be unavailable.
+2025-06-03 18:55:59 [Information] Now listening on: "http://localhost:5169"
+2025-06-03 18:55:59 [Information] Application started. Press Ctrl+C to shut down.
+2025-06-03 18:55:59 [Information] Hosting environment: "Development"
+2025-06-03 18:55:59 [Information] Content root path: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords"
+2025-06-03 18:55:59 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - null null
+2025-06-03 18:55:59 [Warning] Failed to determine the https port for redirect.
+2025-06-03 18:55:59 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - 404 0 null 43.5258ms
+2025-06-03 18:55:59 [Information] Request reached the end of the middleware pipeline without being handled by application code. Request path: "GET" "http"://"localhost:5169""""/", Response status code: 404
+2025-06-03 18:56:10 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 18:56:10 [Information] CORS policy execution successful.
+2025-06-03 18:56:10 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - 204 null null 11.7043ms
+2025-06-03 18:56:10 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 18:56:10 [Information] CORS policy execution successful.
+2025-06-03 18:56:11 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 18:56:11 [Information] Route matched with "{action = \"GetAll\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll()" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 18:56:11 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" - Validation state: Valid
+2025-06-03 18:56:11 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 17.8587ms.
+2025-06-03 18:56:11 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[MedicalRecords.Domain.Models.Patient, MedicalRecords, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2025-06-03 18:56:11 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" in 63.1592ms
+2025-06-03 18:56:11 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 18:56:11 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 200 null "application/json; charset=utf-8" 123.2016ms
+2025-06-03 18:56:12 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 18:56:12 [Information] CORS policy execution successful.
+2025-06-03 18:56:12 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 18:56:12 [Information] Route matched with "{action = \"GetAll\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll()" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 18:56:12 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" - Validation state: Valid
+2025-06-03 18:56:12 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 1.8065ms.
+2025-06-03 18:56:12 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[MedicalRecords.Domain.Models.Patient, MedicalRecords, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2025-06-03 18:56:12 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" in 9.3665ms
+2025-06-03 18:56:12 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 18:56:12 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 200 null "application/json; charset=utf-8" 32.7785ms
+2025-06-03 18:56:24 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Auth/token""" - null null
+2025-06-03 18:56:24 [Information] CORS policy execution successful.
+2025-06-03 18:56:24 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Auth/token""" - 204 null null 2.094ms
+2025-06-03 18:56:24 [Information] Request starting "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Auth/token""" - "application/json" 42
+2025-06-03 18:56:24 [Information] CORS policy execution successful.
+2025-06-03 18:56:24 [Information] Executing endpoint '"MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)"'
+2025-06-03 18:56:24 [Information] Route matched with "{action = \"GenerateToken\", controller = \"Auth\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult GenerateToken(MedicalRecords.Domain.Models.UserLogin)" on controller "MedicalRecords.API.Controllers.AuthController" ("MedicalRecords").
+2025-06-03 18:56:24 [Information] Executing action method "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)" - Validation state: Valid
+2025-06-03 18:56:24 [Information] Executed action method "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 7.3296ms.
+2025-06-03 18:56:24 [Information] Executing "OkObjectResult", writing value of type '"<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]"'.
+2025-06-03 18:56:24 [Information] Executed action "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)" in 29.8851ms
+2025-06-03 18:56:24 [Information] Executed endpoint '"MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)"'
+2025-06-03 18:56:24 [Information] Request finished "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Auth/token""" - 200 null "application/json; charset=utf-8" 36.1543ms
+2025-06-03 18:56:24 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 18:56:24 [Information] CORS policy execution successful.
+2025-06-03 18:56:24 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - 204 null null 0.3759ms
+2025-06-03 18:56:24 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 18:56:24 [Information] CORS policy execution successful.
+2025-06-03 18:56:24 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 18:56:24 [Information] Route matched with "{action = \"GetAll\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll()" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 18:56:24 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" - Validation state: Valid
+2025-06-03 18:56:24 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 0.3237ms.
+2025-06-03 18:56:24 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[MedicalRecords.Domain.Models.Patient, MedicalRecords, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2025-06-03 18:56:24 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" in 2.6801ms
+2025-06-03 18:56:24 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 18:56:24 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 200 null "application/json; charset=utf-8" 4.2227ms
+2025-06-03 18:57:19 [Information] Application is shutting down...
+2025-06-03 18:57:23 [Information] User profile is available. Using '"/Users/soaadabdelaziz/.aspnet/DataProtection-Keys"' as key repository; keys will not be encrypted at rest.
+2025-06-03 18:57:23 [Warning] The WebRootPath was not found: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/wwwroot". Static files may be unavailable.
+2025-06-03 18:57:23 [Information] Now listening on: "http://localhost:5169"
+2025-06-03 18:57:23 [Information] Application started. Press Ctrl+C to shut down.
+2025-06-03 18:57:23 [Information] Hosting environment: "Development"
+2025-06-03 18:57:23 [Information] Content root path: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords"
+2025-06-03 18:57:24 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - null null
+2025-06-03 18:57:24 [Warning] Failed to determine the https port for redirect.
+2025-06-03 18:57:24 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - 404 0 null 54.9562ms
+2025-06-03 18:57:24 [Information] Request reached the end of the middleware pipeline without being handled by application code. Request path: "GET" "http"://"localhost:5169""""/", Response status code: 404
+2025-06-03 18:57:37 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Auth/token""" - null null
+2025-06-03 18:57:37 [Information] CORS policy execution successful.
+2025-06-03 18:57:37 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Auth/token""" - 204 null null 4.8737ms
+2025-06-03 18:57:37 [Information] Request starting "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Auth/token""" - "application/json" 42
+2025-06-03 18:57:37 [Information] CORS policy execution successful.
+2025-06-03 18:57:37 [Information] Executing endpoint '"MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)"'
+2025-06-03 18:57:37 [Information] Route matched with "{action = \"GenerateToken\", controller = \"Auth\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult GenerateToken(MedicalRecords.Domain.Models.UserLogin)" on controller "MedicalRecords.API.Controllers.AuthController" ("MedicalRecords").
+2025-06-03 18:57:37 [Information] Executing action method "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)" - Validation state: Valid
+2025-06-03 18:57:37 [Information] Executed action method "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 4.3794ms.
+2025-06-03 18:57:37 [Information] Executing "OkObjectResult", writing value of type '"<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]"'.
+2025-06-03 18:57:37 [Information] Executed action "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)" in 23.0887ms
+2025-06-03 18:57:37 [Information] Executed endpoint '"MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)"'
+2025-06-03 18:57:37 [Information] Request finished "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Auth/token""" - 200 null "application/json; charset=utf-8" 77.1679ms
+2025-06-03 18:57:37 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 18:57:37 [Information] CORS policy execution successful.
+2025-06-03 18:57:37 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - 204 null null 1.044ms
+2025-06-03 18:57:37 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 18:57:37 [Information] CORS policy execution successful.
+2025-06-03 18:57:37 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 18:57:37 [Information] Route matched with "{action = \"GetAll\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll()" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 18:57:37 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" - Validation state: Valid
+2025-06-03 18:57:37 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 14.8192ms.
+2025-06-03 18:57:37 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[MedicalRecords.Domain.Models.Patient, MedicalRecords, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2025-06-03 18:57:37 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" in 48.7129ms
+2025-06-03 18:57:37 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 18:57:37 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 200 null "application/json; charset=utf-8" 56.382ms
+2025-06-03 18:58:52 [Information] Application is shutting down...
+2025-06-03 19:01:37 [Information] User profile is available. Using '"/Users/soaadabdelaziz/.aspnet/DataProtection-Keys"' as key repository; keys will not be encrypted at rest.
+2025-06-03 19:01:37 [Warning] The WebRootPath was not found: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/wwwroot". Static files may be unavailable.
+2025-06-03 19:01:37 [Information] Now listening on: "http://localhost:5169"
+2025-06-03 19:01:37 [Information] Application started. Press Ctrl+C to shut down.
+2025-06-03 19:01:37 [Information] Hosting environment: "Development"
+2025-06-03 19:01:37 [Information] Content root path: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords"
+2025-06-03 19:01:37 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - null null
+2025-06-03 19:01:37 [Warning] Failed to determine the https port for redirect.
+2025-06-03 19:01:37 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - 404 0 null 38.2652ms
+2025-06-03 19:01:37 [Information] Request reached the end of the middleware pipeline without being handled by application code. Request path: "GET" "http"://"localhost:5169""""/", Response status code: 404
+2025-06-03 19:01:52 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Auth/token""" - null null
+2025-06-03 19:01:52 [Information] CORS policy execution successful.
+2025-06-03 19:01:52 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Auth/token""" - 204 null null 5.7501ms
+2025-06-03 19:01:52 [Information] Request starting "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Auth/token""" - "application/json" 43
+2025-06-03 19:01:52 [Information] CORS policy execution successful.
+2025-06-03 19:01:52 [Information] Executing endpoint '"MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)"'
+2025-06-03 19:01:52 [Information] Route matched with "{action = \"GenerateToken\", controller = \"Auth\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult GenerateToken(MedicalRecords.Domain.Models.UserLogin)" on controller "MedicalRecords.API.Controllers.AuthController" ("MedicalRecords").
+2025-06-03 19:01:52 [Information] Executing action method "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)" - Validation state: Valid
+2025-06-03 19:01:52 [Information] Executed action method "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.UnauthorizedResult" in 0.2717ms.
+2025-06-03 19:01:52 [Information] Executing "ObjectResult", writing value of type '"Microsoft.AspNetCore.Mvc.ProblemDetails"'.
+2025-06-03 19:01:52 [Information] Executed action "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)" in 27.8869ms
+2025-06-03 19:01:52 [Information] Executed endpoint '"MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)"'
+2025-06-03 19:01:52 [Information] Request finished "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Auth/token""" - 401 null "application/problem+json; charset=utf-8" 83.2762ms
+2025-06-03 19:01:58 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Auth/token""" - null null
+2025-06-03 19:01:58 [Information] CORS policy execution successful.
+2025-06-03 19:01:58 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Auth/token""" - 204 null null 2.526ms
+2025-06-03 19:01:58 [Information] Request starting "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Auth/token""" - "application/json" 42
+2025-06-03 19:01:58 [Information] CORS policy execution successful.
+2025-06-03 19:01:58 [Information] Executing endpoint '"MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)"'
+2025-06-03 19:01:58 [Information] Route matched with "{action = \"GenerateToken\", controller = \"Auth\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult GenerateToken(MedicalRecords.Domain.Models.UserLogin)" on controller "MedicalRecords.API.Controllers.AuthController" ("MedicalRecords").
+2025-06-03 19:01:58 [Information] Executing action method "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)" - Validation state: Valid
+2025-06-03 19:01:58 [Information] Executed action method "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 8.9932ms.
+2025-06-03 19:01:58 [Information] Executing "OkObjectResult", writing value of type '"<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]"'.
+2025-06-03 19:01:58 [Information] Executed action "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)" in 13.1701ms
+2025-06-03 19:01:58 [Information] Executed endpoint '"MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)"'
+2025-06-03 19:01:58 [Information] Request finished "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Auth/token""" - 200 null "application/json; charset=utf-8" 17.7999ms
+2025-06-03 19:02:00 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 19:02:00 [Information] CORS policy execution successful.
+2025-06-03 19:02:00 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - 204 null null 1.6225ms
+2025-06-03 19:02:00 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 19:02:00 [Information] CORS policy execution successful.
+2025-06-03 19:02:00 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 19:02:00 [Information] Route matched with "{action = \"GetAll\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll()" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 19:02:01 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" - Validation state: Valid
+2025-06-03 19:02:01 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 17.4667ms.
+2025-06-03 19:02:01 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[MedicalRecords.Domain.Models.Patient, MedicalRecords, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2025-06-03 19:02:01 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" in 62.2532ms
+2025-06-03 19:02:01 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 19:02:01 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 200 null "application/json; charset=utf-8" 72.0072ms
+2025-06-03 19:03:19 [Information] Application is shutting down...
+2025-06-03 19:04:13 [Information] User profile is available. Using '"/Users/soaadabdelaziz/.aspnet/DataProtection-Keys"' as key repository; keys will not be encrypted at rest.
+2025-06-03 19:04:13 [Warning] The WebRootPath was not found: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/wwwroot". Static files may be unavailable.
+2025-06-03 19:04:13 [Information] Now listening on: "http://localhost:5169"
+2025-06-03 19:04:13 [Information] Application started. Press Ctrl+C to shut down.
+2025-06-03 19:04:13 [Information] Hosting environment: "Development"
+2025-06-03 19:04:13 [Information] Content root path: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords"
+2025-06-03 19:04:14 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - null null
+2025-06-03 19:04:14 [Warning] Failed to determine the https port for redirect.
+2025-06-03 19:04:14 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - 404 0 null 58.3205ms
+2025-06-03 19:04:14 [Information] Request reached the end of the middleware pipeline without being handled by application code. Request path: "GET" "http"://"localhost:5169""""/", Response status code: 404
+2025-06-03 19:04:18 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/index.html""" - null null
+2025-06-03 19:04:18 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/index.html""" - 200 null "text/html;charset=utf-8" 44.9085ms
+2025-06-03 19:04:18 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/v1/swagger.json""" - null null
+2025-06-03 19:04:18 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/v1/swagger.json""" - 200 null "application/json;charset=utf-8" 53.5487ms
+2025-06-03 19:04:33 [Information] Request starting "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Auth/token""" - "application/json" 51
+2025-06-03 19:04:33 [Information] CORS policy execution successful.
+2025-06-03 19:04:33 [Information] Executing endpoint '"MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)"'
+2025-06-03 19:04:33 [Information] Route matched with "{action = \"GenerateToken\", controller = \"Auth\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult GenerateToken(MedicalRecords.Domain.Models.UserLogin)" on controller "MedicalRecords.API.Controllers.AuthController" ("MedicalRecords").
+2025-06-03 19:04:33 [Information] Executing action method "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)" - Validation state: Valid
+2025-06-03 19:04:33 [Information] Executed action method "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 13.2264ms.
+2025-06-03 19:04:33 [Information] Executing "OkObjectResult", writing value of type '"<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]"'.
+2025-06-03 19:04:33 [Information] Executed action "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)" in 41.9018ms
+2025-06-03 19:04:33 [Information] Executed endpoint '"MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)"'
+2025-06-03 19:04:33 [Information] Request finished "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Auth/token""" - 200 null "application/json; charset=utf-8" 61.4287ms
+2025-06-03 19:05:51 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 19:05:51 [Information] Authorization failed. "These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user."
+2025-06-03 19:05:51 [Information] AuthenticationScheme: "Bearer" was challenged.
+2025-06-03 19:05:51 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 401 0 null 10.2277ms
+2025-06-03 19:49:52 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 19:49:52 [Information] CORS policy execution successful.
+2025-06-03 19:49:52 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - 204 null null 3.6715ms
+2025-06-03 19:49:52 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 19:49:52 [Information] CORS policy execution successful.
+2025-06-03 19:49:52 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 19:49:52 [Information] Route matched with "{action = \"GetAll\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll()" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 19:49:52 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" - Validation state: Valid
+2025-06-03 19:49:52 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 14.844ms.
+2025-06-03 19:49:52 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[MedicalRecords.Domain.Models.Patient, MedicalRecords, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2025-06-03 19:49:52 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" in 79.9426ms
+2025-06-03 19:49:52 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 19:49:52 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 200 null "application/json; charset=utf-8" 128.1711ms
+2025-06-03 19:49:56 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 19:49:56 [Information] CORS policy execution successful.
+2025-06-03 19:49:56 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 19:49:56 [Information] Route matched with "{action = \"GetAll\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll()" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 19:49:56 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" - Validation state: Valid
+2025-06-03 19:49:56 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 0.5942ms.
+2025-06-03 19:49:56 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[MedicalRecords.Domain.Models.Patient, MedicalRecords, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2025-06-03 19:49:56 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" in 3.0602ms
+2025-06-03 19:49:56 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 19:49:56 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 200 null "application/json; charset=utf-8" 4.9801ms
+2025-06-03 19:51:01 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients/2e523410-22d5-4094-b14a-0ef4334f993e""" - null null
+2025-06-03 19:51:01 [Information] CORS policy execution successful.
+2025-06-03 19:51:01 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients/2e523410-22d5-4094-b14a-0ef4334f993e""" - 204 null null 2.2027ms
+2025-06-03 19:51:01 [Information] Request starting "HTTP/1.1" "DELETE" "http"://"localhost:5169""""/api/Patients/2e523410-22d5-4094-b14a-0ef4334f993e""" - null null
+2025-06-03 19:51:01 [Information] CORS policy execution successful.
+2025-06-03 19:51:01 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.Delete (MedicalRecords)"'
+2025-06-03 19:51:01 [Information] Route matched with "{action = \"Delete\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Delete(System.Guid)" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 19:51:01 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.Delete (MedicalRecords)" - Validation state: Valid
+2025-06-03 19:51:01 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.Delete (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.NoContentResult" in 23.0172ms.
+2025-06-03 19:51:01 [Information] Executing StatusCodeResult, setting HTTP status code 204
+2025-06-03 19:51:01 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.Delete (MedicalRecords)" in 28.6507ms
+2025-06-03 19:51:01 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.Delete (MedicalRecords)"'
+2025-06-03 19:51:01 [Information] Request finished "HTTP/1.1" "DELETE" "http"://"localhost:5169""""/api/Patients/2e523410-22d5-4094-b14a-0ef4334f993e""" - 204 null null 35.0855ms
+2025-06-03 19:51:01 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 19:51:01 [Information] CORS policy execution successful.
+2025-06-03 19:51:01 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - 204 null null 0.1795ms
+2025-06-03 19:51:01 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 19:51:01 [Information] CORS policy execution successful.
+2025-06-03 19:51:01 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 19:51:01 [Information] Route matched with "{action = \"GetAll\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll()" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 19:51:01 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" - Validation state: Valid
+2025-06-03 19:51:01 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 0.1799ms.
+2025-06-03 19:51:01 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[MedicalRecords.Domain.Models.Patient, MedicalRecords, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2025-06-03 19:51:01 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" in 0.6971ms
+2025-06-03 19:51:01 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 19:51:01 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 200 null "application/json; charset=utf-8" 1.3612ms
+2025-06-03 19:51:04 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients/09e0b552-bbba-4f72-9239-fd227db78f4a""" - null null
+2025-06-03 19:51:04 [Information] CORS policy execution successful.
+2025-06-03 19:51:04 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients/09e0b552-bbba-4f72-9239-fd227db78f4a""" - 204 null null 0.8564ms
+2025-06-03 19:51:04 [Information] Request starting "HTTP/1.1" "DELETE" "http"://"localhost:5169""""/api/Patients/09e0b552-bbba-4f72-9239-fd227db78f4a""" - null null
+2025-06-03 19:51:04 [Information] CORS policy execution successful.
+2025-06-03 19:51:04 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.Delete (MedicalRecords)"'
+2025-06-03 19:51:04 [Information] Route matched with "{action = \"Delete\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Delete(System.Guid)" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 19:51:04 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.Delete (MedicalRecords)" - Validation state: Valid
+2025-06-03 19:51:04 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.Delete (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.NoContentResult" in 2.7203ms.
+2025-06-03 19:51:04 [Information] Executing StatusCodeResult, setting HTTP status code 204
+2025-06-03 19:51:04 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.Delete (MedicalRecords)" in 4.7355ms
+2025-06-03 19:51:04 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.Delete (MedicalRecords)"'
+2025-06-03 19:51:04 [Information] Request finished "HTTP/1.1" "DELETE" "http"://"localhost:5169""""/api/Patients/09e0b552-bbba-4f72-9239-fd227db78f4a""" - 204 null null 7.3917ms
+2025-06-03 19:51:04 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 19:51:04 [Information] CORS policy execution successful.
+2025-06-03 19:51:04 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 19:51:04 [Information] Route matched with "{action = \"GetAll\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll()" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 19:51:04 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" - Validation state: Valid
+2025-06-03 19:51:04 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 0.4288ms.
+2025-06-03 19:51:04 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[MedicalRecords.Domain.Models.Patient, MedicalRecords, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2025-06-03 19:51:04 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" in 1.5906ms
+2025-06-03 19:51:04 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 19:51:04 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 200 null "application/json; charset=utf-8" 2.8952ms
+2025-06-03 19:51:06 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients/2a90a273-93d8-4a54-82fe-b11968889454""" - null null
+2025-06-03 19:51:06 [Information] CORS policy execution successful.
+2025-06-03 19:51:06 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients/2a90a273-93d8-4a54-82fe-b11968889454""" - 204 null null 0.6641ms
+2025-06-03 19:51:06 [Information] Request starting "HTTP/1.1" "DELETE" "http"://"localhost:5169""""/api/Patients/2a90a273-93d8-4a54-82fe-b11968889454""" - null null
+2025-06-03 19:51:06 [Information] CORS policy execution successful.
+2025-06-03 19:51:06 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.Delete (MedicalRecords)"'
+2025-06-03 19:51:06 [Information] Route matched with "{action = \"Delete\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Delete(System.Guid)" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 19:51:06 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.Delete (MedicalRecords)" - Validation state: Valid
+2025-06-03 19:51:06 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.Delete (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.NoContentResult" in 2.4655ms.
+2025-06-03 19:51:06 [Information] Executing StatusCodeResult, setting HTTP status code 204
+2025-06-03 19:51:06 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.Delete (MedicalRecords)" in 3.9069ms
+2025-06-03 19:51:06 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.Delete (MedicalRecords)"'
+2025-06-03 19:51:06 [Information] Request finished "HTTP/1.1" "DELETE" "http"://"localhost:5169""""/api/Patients/2a90a273-93d8-4a54-82fe-b11968889454""" - 204 null null 6.896ms
+2025-06-03 19:51:06 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 19:51:06 [Information] CORS policy execution successful.
+2025-06-03 19:51:06 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - 204 null null 0.3954ms
+2025-06-03 19:51:06 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 19:51:06 [Information] CORS policy execution successful.
+2025-06-03 19:51:06 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 19:51:06 [Information] Route matched with "{action = \"GetAll\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll()" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 19:51:06 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" - Validation state: Valid
+2025-06-03 19:51:06 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 0.3798ms.
+2025-06-03 19:51:06 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[MedicalRecords.Domain.Models.Patient, MedicalRecords, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2025-06-03 19:51:06 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" in 1.4744ms
+2025-06-03 19:51:06 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 19:51:06 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 200 null "application/json; charset=utf-8" 2.6975ms
+2025-06-03 19:51:09 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients/3105cdbb-1686-4c3c-b333-e791c6154706""" - null null
+2025-06-03 19:51:09 [Information] CORS policy execution successful.
+2025-06-03 19:51:09 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients/3105cdbb-1686-4c3c-b333-e791c6154706""" - 204 null null 0.6817ms
+2025-06-03 19:51:09 [Information] Request starting "HTTP/1.1" "DELETE" "http"://"localhost:5169""""/api/Patients/3105cdbb-1686-4c3c-b333-e791c6154706""" - null null
+2025-06-03 19:51:09 [Information] CORS policy execution successful.
+2025-06-03 19:51:09 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.Delete (MedicalRecords)"'
+2025-06-03 19:51:09 [Information] Route matched with "{action = \"Delete\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Delete(System.Guid)" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 19:51:09 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.Delete (MedicalRecords)" - Validation state: Valid
+2025-06-03 19:51:09 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.Delete (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.NoContentResult" in 1.7844ms.
+2025-06-03 19:51:09 [Information] Executing StatusCodeResult, setting HTTP status code 204
+2025-06-03 19:51:09 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.Delete (MedicalRecords)" in 3.7947ms
+2025-06-03 19:51:09 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.Delete (MedicalRecords)"'
+2025-06-03 19:51:09 [Information] Request finished "HTTP/1.1" "DELETE" "http"://"localhost:5169""""/api/Patients/3105cdbb-1686-4c3c-b333-e791c6154706""" - 204 null null 5.8188ms
+2025-06-03 19:51:09 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 19:51:09 [Information] CORS policy execution successful.
+2025-06-03 19:51:09 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 19:51:09 [Information] Route matched with "{action = \"GetAll\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll()" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 19:51:09 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" - Validation state: Valid
+2025-06-03 19:51:09 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 0.25ms.
+2025-06-03 19:51:09 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[MedicalRecords.Domain.Models.Patient, MedicalRecords, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2025-06-03 19:51:09 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" in 1.137ms
+2025-06-03 19:51:09 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 19:51:09 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 200 null "application/json; charset=utf-8" 2.1252ms
+2025-06-03 19:51:18 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 19:51:18 [Information] CORS policy execution successful.
+2025-06-03 19:51:18 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - 204 null null 1.0915ms
+2025-06-03 19:51:18 [Information] Request starting "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Patients""" - "application/json" 105
+2025-06-03 19:51:18 [Information] CORS policy execution successful.
+2025-06-03 19:51:18 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)"'
+2025-06-03 19:51:18 [Information] Route matched with "{action = \"Create\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(MedicalRecords.Domain.Models.Patient)" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 19:51:18 [Information] Executing "BadRequestObjectResult", writing value of type '"Microsoft.AspNetCore.Mvc.ValidationProblemDetails"'.
+2025-06-03 19:51:18 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)" in 23.2437ms
+2025-06-03 19:51:18 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)"'
+2025-06-03 19:51:18 [Information] Request finished "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Patients""" - 400 null "application/problem+json; charset=utf-8" 29.6375ms
+2025-06-03 19:51:30 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 19:51:30 [Information] CORS policy execution successful.
+2025-06-03 19:51:30 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - 204 null null 1.6731ms
+2025-06-03 19:51:30 [Information] Request starting "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Patients""" - "application/json" 105
+2025-06-03 19:51:30 [Information] CORS policy execution successful.
+2025-06-03 19:51:30 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)"'
+2025-06-03 19:51:30 [Information] Route matched with "{action = \"Create\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(MedicalRecords.Domain.Models.Patient)" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 19:51:30 [Information] Executing "BadRequestObjectResult", writing value of type '"Microsoft.AspNetCore.Mvc.ValidationProblemDetails"'.
+2025-06-03 19:51:30 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)" in 2.2922ms
+2025-06-03 19:51:30 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)"'
+2025-06-03 19:51:30 [Information] Request finished "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Patients""" - 400 null "application/problem+json; charset=utf-8" 3.4719ms
+2025-06-03 19:53:35 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 19:53:35 [Information] CORS policy execution successful.
+2025-06-03 19:53:35 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - 204 null null 2.091ms
+2025-06-03 19:53:35 [Information] Request starting "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Patients""" - "application/json" 105
+2025-06-03 19:53:35 [Information] CORS policy execution successful.
+2025-06-03 19:53:35 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)"'
+2025-06-03 19:53:35 [Information] Route matched with "{action = \"Create\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(MedicalRecords.Domain.Models.Patient)" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 19:53:35 [Information] Executing "BadRequestObjectResult", writing value of type '"Microsoft.AspNetCore.Mvc.ValidationProblemDetails"'.
+2025-06-03 19:53:35 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)" in 3.3237ms
+2025-06-03 19:53:35 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)"'
+2025-06-03 19:53:35 [Information] Request finished "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Patients""" - 400 null "application/problem+json; charset=utf-8" 4.6896ms
+2025-06-03 19:53:50 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 19:53:50 [Information] CORS policy execution successful.
+2025-06-03 19:53:50 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - 204 null null 0.654ms
+2025-06-03 19:53:50 [Information] Request starting "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Patients""" - "application/json" 105
+2025-06-03 19:53:50 [Information] CORS policy execution successful.
+2025-06-03 19:53:50 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)"'
+2025-06-03 19:53:50 [Information] Route matched with "{action = \"Create\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(MedicalRecords.Domain.Models.Patient)" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 19:53:50 [Information] Executing "BadRequestObjectResult", writing value of type '"Microsoft.AspNetCore.Mvc.ValidationProblemDetails"'.
+2025-06-03 19:53:50 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)" in 1.9603ms
+2025-06-03 19:53:50 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)"'
+2025-06-03 19:53:50 [Information] Request finished "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Patients""" - 400 null "application/problem+json; charset=utf-8" 3.536ms
+2025-06-03 19:54:43 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 19:54:43 [Information] CORS policy execution successful.
+2025-06-03 19:54:43 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - 204 null null 2.1249ms
+2025-06-03 19:54:43 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 19:54:43 [Information] CORS policy execution successful.
+2025-06-03 19:54:43 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 19:54:43 [Information] Route matched with "{action = \"GetAll\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll()" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 19:54:43 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" - Validation state: Valid
+2025-06-03 19:54:43 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 0.5891ms.
+2025-06-03 19:54:43 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[MedicalRecords.Domain.Models.Patient, MedicalRecords, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2025-06-03 19:54:43 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" in 2.3538ms
+2025-06-03 19:54:43 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 19:54:43 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 200 null "application/json; charset=utf-8" 3.3717ms
+2025-06-03 19:54:44 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 19:54:44 [Information] CORS policy execution successful.
+2025-06-03 19:54:44 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 19:54:44 [Information] Route matched with "{action = \"GetAll\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll()" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 19:54:44 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" - Validation state: Valid
+2025-06-03 19:54:44 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 0.2562ms.
+2025-06-03 19:54:44 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[MedicalRecords.Domain.Models.Patient, MedicalRecords, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2025-06-03 19:54:44 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" in 0.9931ms
+2025-06-03 19:54:44 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 19:54:44 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 200 null "application/json; charset=utf-8" 2.9065ms
+2025-06-03 19:55:14 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 19:55:14 [Information] CORS policy execution successful.
+2025-06-03 19:55:14 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - 204 null null 0.3611ms
+2025-06-03 19:55:14 [Information] Request starting "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Patients""" - "application/json" 105
+2025-06-03 19:55:14 [Information] CORS policy execution successful.
+2025-06-03 19:55:14 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)"'
+2025-06-03 19:55:14 [Information] Route matched with "{action = \"Create\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(MedicalRecords.Domain.Models.Patient)" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 19:55:14 [Information] Executing "BadRequestObjectResult", writing value of type '"Microsoft.AspNetCore.Mvc.ValidationProblemDetails"'.
+2025-06-03 19:55:14 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)" in 1.199ms
+2025-06-03 19:55:14 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)"'
+2025-06-03 19:55:14 [Information] Request finished "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Patients""" - 400 null "application/problem+json; charset=utf-8" 1.8723ms
+2025-06-03 19:56:57 [Information] Application is shutting down...
+2025-06-03 19:57:02 [Information] User profile is available. Using '"/Users/soaadabdelaziz/.aspnet/DataProtection-Keys"' as key repository; keys will not be encrypted at rest.
+2025-06-03 19:57:02 [Warning] The WebRootPath was not found: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/wwwroot". Static files may be unavailable.
+2025-06-03 19:57:02 [Information] Now listening on: "http://localhost:5169"
+2025-06-03 19:57:02 [Information] Application started. Press Ctrl+C to shut down.
+2025-06-03 19:57:02 [Information] Hosting environment: "Development"
+2025-06-03 19:57:02 [Information] Content root path: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords"
+2025-06-03 19:57:02 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - null null
+2025-06-03 19:57:02 [Warning] Failed to determine the https port for redirect.
+2025-06-03 19:57:02 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - 404 0 null 48.2965ms
+2025-06-03 19:57:02 [Information] Request reached the end of the middleware pipeline without being handled by application code. Request path: "GET" "http"://"localhost:5169""""/", Response status code: 404
+2025-06-03 19:57:34 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 19:57:34 [Information] CORS policy execution successful.
+2025-06-03 19:57:34 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - 204 null null 4.4425ms
+2025-06-03 19:57:34 [Information] Request starting "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Patients""" - "application/json" 105
+2025-06-03 19:57:34 [Information] CORS policy execution successful.
+2025-06-03 19:57:34 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)"'
+2025-06-03 19:57:34 [Information] Route matched with "{action = \"Create\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(MedicalRecords.Domain.Models.Patient)" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 19:57:34 [Information] Executing "BadRequestObjectResult", writing value of type '"Microsoft.AspNetCore.Mvc.ValidationProblemDetails"'.
+2025-06-03 19:57:34 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)" in 45.4249ms
+2025-06-03 19:57:34 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)"'
+2025-06-03 19:57:34 [Information] Request finished "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Patients""" - 400 null "application/problem+json; charset=utf-8" 93.2367ms
+2025-06-03 20:01:17 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 20:01:17 [Information] CORS policy execution successful.
+2025-06-03 20:01:17 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - 204 null null 4.1027ms
+2025-06-03 20:01:17 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 20:01:17 [Information] CORS policy execution successful.
+2025-06-03 20:01:17 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 20:01:17 [Information] Route matched with "{action = \"GetAll\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll()" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 20:01:17 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" - Validation state: Valid
+2025-06-03 20:01:17 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 20.1613ms.
+2025-06-03 20:01:17 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[MedicalRecords.Domain.Models.Patient, MedicalRecords, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2025-06-03 20:01:17 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" in 31.114ms
+2025-06-03 20:01:17 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 20:01:17 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 200 null "application/json; charset=utf-8" 40.1495ms
+2025-06-03 20:01:18 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 20:01:18 [Information] CORS policy execution successful.
+2025-06-03 20:01:18 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 20:01:18 [Information] Route matched with "{action = \"GetAll\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll()" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 20:01:18 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" - Validation state: Valid
+2025-06-03 20:01:18 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 0.5958ms.
+2025-06-03 20:01:18 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[MedicalRecords.Domain.Models.Patient, MedicalRecords, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2025-06-03 20:01:18 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" in 2.4685ms
+2025-06-03 20:01:18 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 20:01:18 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 200 null "application/json; charset=utf-8" 6.1913ms
+2025-06-03 20:01:26 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 20:01:26 [Information] CORS policy execution successful.
+2025-06-03 20:01:26 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - 204 null null 1.0417ms
+2025-06-03 20:01:26 [Information] Request starting "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Patients""" - "application/json" 141
+2025-06-03 20:01:26 [Information] CORS policy execution successful.
+2025-06-03 20:01:26 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)"'
+2025-06-03 20:01:26 [Information] Route matched with "{action = \"Create\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(MedicalRecords.Domain.Models.Patient)" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 20:01:26 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)" - Validation state: Valid
+2025-06-03 20:01:26 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.CreatedAtActionResult" in 19.0387ms.
+2025-06-03 20:01:26 [Information] Executing "CreatedAtActionResult", writing value of type '"MedicalRecords.Domain.Models.Patient"'.
+2025-06-03 20:01:26 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)" in 35.3066ms
+2025-06-03 20:01:26 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)"'
+2025-06-03 20:01:26 [Information] Request finished "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Patients""" - 201 null "application/json; charset=utf-8" 36.0829ms
+2025-06-03 20:01:27 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 20:01:27 [Information] CORS policy execution successful.
+2025-06-03 20:01:27 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 20:01:27 [Information] Route matched with "{action = \"GetAll\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll()" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 20:01:27 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" - Validation state: Valid
+2025-06-03 20:01:27 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 0.3087ms.
+2025-06-03 20:01:27 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[MedicalRecords.Domain.Models.Patient, MedicalRecords, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2025-06-03 20:01:27 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" in 1.1937ms
+2025-06-03 20:01:27 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 20:01:27 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 200 null "application/json; charset=utf-8" 2.9638ms
+2025-06-03 20:05:13 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 20:05:13 [Information] CORS policy execution successful.
+2025-06-03 20:05:13 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - 204 null null 3.0306ms
+2025-06-03 20:05:13 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 20:05:13 [Information] CORS policy execution successful.
+2025-06-03 20:05:13 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 20:05:13 [Information] Route matched with "{action = \"GetAll\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll()" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 20:05:13 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" - Validation state: Valid
+2025-06-03 20:05:13 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 1.4807ms.
+2025-06-03 20:05:13 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[MedicalRecords.Domain.Models.Patient, MedicalRecords, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2025-06-03 20:05:13 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" in 10.7332ms
+2025-06-03 20:05:13 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 20:05:13 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 200 null "application/json; charset=utf-8" 13.7849ms
+2025-06-03 20:05:16 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 20:05:16 [Information] CORS policy execution successful.
+2025-06-03 20:05:16 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 20:05:16 [Information] Route matched with "{action = \"GetAll\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll()" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 20:05:16 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" - Validation state: Valid
+2025-06-03 20:05:16 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 0.2468ms.
+2025-06-03 20:05:16 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[MedicalRecords.Domain.Models.Patient, MedicalRecords, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2025-06-03 20:05:16 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" in 1.3183ms
+2025-06-03 20:05:16 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 20:05:16 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 200 null "application/json; charset=utf-8" 3.056ms
+2025-06-03 20:05:27 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 20:05:27 [Information] CORS policy execution successful.
+2025-06-03 20:05:27 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - 204 null null 0.5385ms
+2025-06-03 20:05:27 [Information] Request starting "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Patients""" - "application/json" 209
+2025-06-03 20:05:27 [Information] CORS policy execution successful.
+2025-06-03 20:05:27 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)"'
+2025-06-03 20:05:27 [Information] Route matched with "{action = \"Create\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(MedicalRecords.Domain.Models.Patient)" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 20:05:27 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)" - Validation state: Valid
+2025-06-03 20:05:27 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.CreatedAtActionResult" in 1.5916ms.
+2025-06-03 20:05:27 [Information] Executing "CreatedAtActionResult", writing value of type '"MedicalRecords.Domain.Models.Patient"'.
+2025-06-03 20:05:27 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)" in 3.863ms
+2025-06-03 20:05:27 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)"'
+2025-06-03 20:05:27 [Information] Request finished "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Patients""" - 201 null "application/json; charset=utf-8" 5.2871ms
+2025-06-03 20:05:27 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 20:05:27 [Information] CORS policy execution successful.
+2025-06-03 20:05:27 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 20:05:27 [Information] Route matched with "{action = \"GetAll\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll()" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 20:05:27 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" - Validation state: Valid
+2025-06-03 20:05:27 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 0.2965ms.
+2025-06-03 20:05:27 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[MedicalRecords.Domain.Models.Patient, MedicalRecords, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2025-06-03 20:05:27 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" in 0.8061ms
+2025-06-03 20:05:27 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 20:05:27 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 200 null "application/json; charset=utf-8" 1.3755ms
+2025-06-03 20:08:09 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 20:08:09 [Information] CORS policy execution successful.
+2025-06-03 20:08:09 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - 204 null null 0.4596ms
+2025-06-03 20:08:09 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 20:08:09 [Information] CORS policy execution successful.
+2025-06-03 20:08:09 [Information] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '03/06/2025 5:01:58 PM', Current time (UTC): '03/06/2025 5:08:09 PM'.
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-06-03 20:08:09 [Information] "Bearer" was not authenticated. Failure message: "IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '03/06/2025 5:01:58 PM', Current time (UTC): '03/06/2025 5:08:09 PM'."
+2025-06-03 20:08:09 [Information] Authorization failed. "These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user."
+2025-06-03 20:08:09 [Information] AuthenticationScheme: "Bearer" was challenged.
+2025-06-03 20:08:09 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 401 0 null 17.7402ms
+2025-06-03 20:08:14 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 20:08:14 [Information] CORS policy execution successful.
+2025-06-03 20:08:14 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - 204 null null 0.5457ms
+2025-06-03 20:08:14 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 20:08:14 [Information] CORS policy execution successful.
+2025-06-03 20:08:14 [Information] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '03/06/2025 5:01:58 PM', Current time (UTC): '03/06/2025 5:08:14 PM'.
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-06-03 20:08:14 [Information] "Bearer" was not authenticated. Failure message: "IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '03/06/2025 5:01:58 PM', Current time (UTC): '03/06/2025 5:08:14 PM'."
+2025-06-03 20:08:14 [Information] Authorization failed. "These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user."
+2025-06-03 20:08:14 [Information] AuthenticationScheme: "Bearer" was challenged.
+2025-06-03 20:08:14 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 401 0 null 1.2181ms
+2025-06-03 20:08:20 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 20:08:20 [Information] CORS policy execution successful.
+2025-06-03 20:08:20 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - 204 null null 0.5526ms
+2025-06-03 20:08:20 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 20:08:20 [Information] CORS policy execution successful.
+2025-06-03 20:08:20 [Information] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '03/06/2025 5:01:58 PM', Current time (UTC): '03/06/2025 5:08:20 PM'.
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-06-03 20:08:20 [Information] "Bearer" was not authenticated. Failure message: "IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '03/06/2025 5:01:58 PM', Current time (UTC): '03/06/2025 5:08:20 PM'."
+2025-06-03 20:08:20 [Information] Authorization failed. "These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user."
+2025-06-03 20:08:20 [Information] AuthenticationScheme: "Bearer" was challenged.
+2025-06-03 20:08:20 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 401 0 null 1.1367ms
+2025-06-03 20:08:36 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 20:08:36 [Information] Authorization failed. "These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user."
+2025-06-03 20:08:36 [Information] AuthenticationScheme: "Bearer" was challenged.
+2025-06-03 20:08:36 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 401 0 null 0.8995ms
+2025-06-03 20:08:41 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/index.html""" - null null
+2025-06-03 20:08:41 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/index.html""" - 200 null "text/html;charset=utf-8" 52.3058ms
+2025-06-03 20:08:41 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/v1/swagger.json""" - null null
+2025-06-03 20:08:41 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/v1/swagger.json""" - 200 null "application/json;charset=utf-8" 47.1149ms
+2025-06-03 20:08:53 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 20:08:53 [Information] CORS policy execution successful.
+2025-06-03 20:08:53 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - 204 null null 1.6547ms
+2025-06-03 20:08:53 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 20:08:53 [Information] CORS policy execution successful.
+2025-06-03 20:08:53 [Information] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '03/06/2025 5:01:58 PM', Current time (UTC): '03/06/2025 5:08:53 PM'.
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-06-03 20:08:53 [Information] "Bearer" was not authenticated. Failure message: "IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '03/06/2025 5:01:58 PM', Current time (UTC): '03/06/2025 5:08:53 PM'."
+2025-06-03 20:08:53 [Information] Authorization failed. "These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user."
+2025-06-03 20:08:53 [Information] AuthenticationScheme: "Bearer" was challenged.
+2025-06-03 20:08:53 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 401 0 null 1.3883ms
+2025-06-03 20:09:01 [Information] Application is shutting down...
+2025-06-03 20:09:03 [Information] User profile is available. Using '"/Users/soaadabdelaziz/.aspnet/DataProtection-Keys"' as key repository; keys will not be encrypted at rest.
+2025-06-03 20:09:03 [Warning] The WebRootPath was not found: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/wwwroot". Static files may be unavailable.
+2025-06-03 20:09:03 [Information] Now listening on: "http://localhost:5169"
+2025-06-03 20:09:03 [Information] Application started. Press Ctrl+C to shut down.
+2025-06-03 20:09:03 [Information] Hosting environment: "Development"
+2025-06-03 20:09:03 [Information] Content root path: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords"
+2025-06-03 20:09:04 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - null null
+2025-06-03 20:09:04 [Warning] Failed to determine the https port for redirect.
+2025-06-03 20:09:04 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - 404 0 null 72.3205ms
+2025-06-03 20:09:04 [Information] Request reached the end of the middleware pipeline without being handled by application code. Request path: "GET" "http"://"localhost:5169""""/", Response status code: 404
+2025-06-03 20:09:09 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 20:09:09 [Information] CORS policy execution successful.
+2025-06-03 20:09:09 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - 204 null null 8.2336ms
+2025-06-03 20:09:09 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 20:09:09 [Information] CORS policy execution successful.
+2025-06-03 20:09:09 [Information] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '03/06/2025 5:01:58 PM', Current time (UTC): '03/06/2025 5:09:09 PM'.
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-06-03 20:09:09 [Information] "Bearer" was not authenticated. Failure message: "IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '03/06/2025 5:01:58 PM', Current time (UTC): '03/06/2025 5:09:09 PM'."
+2025-06-03 20:09:09 [Information] Authorization failed. "These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user."
+2025-06-03 20:09:09 [Information] AuthenticationScheme: "Bearer" was challenged.
+2025-06-03 20:09:09 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 401 0 null 47.5608ms
+2025-06-03 20:10:39 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 20:10:39 [Information] CORS policy execution successful.
+2025-06-03 20:10:39 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - 204 null null 2.0707ms
+2025-06-03 20:10:39 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 20:10:39 [Information] CORS policy execution successful.
+2025-06-03 20:10:39 [Information] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '03/06/2025 5:01:58 PM', Current time (UTC): '03/06/2025 5:10:39 PM'.
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-06-03 20:10:39 [Information] "Bearer" was not authenticated. Failure message: "IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '03/06/2025 5:01:58 PM', Current time (UTC): '03/06/2025 5:10:39 PM'."
+2025-06-03 20:10:39 [Information] Authorization failed. "These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user."
+2025-06-03 20:10:39 [Information] AuthenticationScheme: "Bearer" was challenged.
+2025-06-03 20:10:39 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 401 0 null 6.2259ms
+2025-06-03 20:10:43 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 20:10:43 [Information] CORS policy execution successful.
+2025-06-03 20:10:43 [Information] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '03/06/2025 5:01:58 PM', Current time (UTC): '03/06/2025 5:10:43 PM'.
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-06-03 20:10:43 [Information] "Bearer" was not authenticated. Failure message: "IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '03/06/2025 5:01:58 PM', Current time (UTC): '03/06/2025 5:10:43 PM'."
+2025-06-03 20:10:43 [Information] Authorization failed. "These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user."
+2025-06-03 20:10:43 [Information] AuthenticationScheme: "Bearer" was challenged.
+2025-06-03 20:10:43 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 401 0 null 4.298ms
+2025-06-03 20:11:23 [Information] Application is shutting down...
+2025-06-03 20:11:26 [Information] User profile is available. Using '"/Users/soaadabdelaziz/.aspnet/DataProtection-Keys"' as key repository; keys will not be encrypted at rest.
+2025-06-03 20:11:26 [Warning] The WebRootPath was not found: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/wwwroot". Static files may be unavailable.
+2025-06-03 20:11:26 [Information] Now listening on: "http://localhost:5169"
+2025-06-03 20:11:26 [Information] Application started. Press Ctrl+C to shut down.
+2025-06-03 20:11:26 [Information] Hosting environment: "Development"
+2025-06-03 20:11:26 [Information] Content root path: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords"
+2025-06-03 20:11:26 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - null null
+2025-06-03 20:11:26 [Warning] Failed to determine the https port for redirect.
+2025-06-03 20:11:26 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - 404 0 null 58.046ms
+2025-06-03 20:11:26 [Information] Request reached the end of the middleware pipeline without being handled by application code. Request path: "GET" "http"://"localhost:5169""""/", Response status code: 404
+2025-06-03 20:11:43 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Auth/token""" - null null
+2025-06-03 20:11:43 [Information] CORS policy execution successful.
+2025-06-03 20:11:43 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Auth/token""" - 204 null null 4.5668ms
+2025-06-03 20:11:43 [Information] Request starting "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Auth/token""" - "application/json" 42
+2025-06-03 20:11:43 [Information] CORS policy execution successful.
+2025-06-03 20:11:43 [Information] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '03/06/2025 5:01:58 PM', Current time (UTC): '03/06/2025 5:11:43 PM'.
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-06-03 20:11:43 [Information] "Bearer" was not authenticated. Failure message: "IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '03/06/2025 5:01:58 PM', Current time (UTC): '03/06/2025 5:11:43 PM'."
+2025-06-03 20:11:43 [Information] Executing endpoint '"MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)"'
+2025-06-03 20:11:43 [Information] Route matched with "{action = \"GenerateToken\", controller = \"Auth\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult GenerateToken(MedicalRecords.Domain.Models.UserLogin)" on controller "MedicalRecords.API.Controllers.AuthController" ("MedicalRecords").
+2025-06-03 20:11:43 [Information] Executing action method "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)" - Validation state: Valid
+2025-06-03 20:11:43 [Information] Executed action method "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 4.355ms.
+2025-06-03 20:11:43 [Information] Executing "OkObjectResult", writing value of type '"<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]"'.
+2025-06-03 20:11:43 [Information] Executed action "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)" in 21.9562ms
+2025-06-03 20:11:43 [Information] Executed endpoint '"MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)"'
+2025-06-03 20:11:43 [Information] Request finished "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Auth/token""" - 200 null "application/json; charset=utf-8" 84.7338ms
+2025-06-03 20:11:47 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 20:11:47 [Information] CORS policy execution successful.
+2025-06-03 20:11:47 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - 204 null null 2.917ms
+2025-06-03 20:11:47 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 20:11:47 [Information] CORS policy execution successful.
+2025-06-03 20:11:47 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 20:11:47 [Information] Route matched with "{action = \"GetAll\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll()" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 20:11:47 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" - Validation state: Valid
+2025-06-03 20:11:47 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 17.4862ms.
+2025-06-03 20:11:47 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[MedicalRecords.Domain.Models.Patient, MedicalRecords, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2025-06-03 20:11:47 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" in 59.6924ms
+2025-06-03 20:11:47 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 20:11:47 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 200 null "application/json; charset=utf-8" 78.435ms
+2025-06-03 20:12:03 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients/3fa85f64-5717-4562-b3fc-2c963f66afa6""" - null null
+2025-06-03 20:12:03 [Information] CORS policy execution successful.
+2025-06-03 20:12:03 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients/3fa85f64-5717-4562-b3fc-2c963f66afa6""" - 204 null null 1.2547ms
+2025-06-03 20:12:03 [Information] Request starting "HTTP/1.1" "PUT" "http"://"localhost:5169""""/api/Patients/3fa85f64-5717-4562-b3fc-2c963f66afa6""" - "application/json" 146
+2025-06-03 20:12:03 [Information] CORS policy execution successful.
+2025-06-03 20:12:03 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.Update (MedicalRecords)"'
+2025-06-03 20:12:03 [Information] Route matched with "{action = \"Update\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Update(System.Guid, MedicalRecords.Domain.Models.Patient)" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 20:12:03 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.Update (MedicalRecords)" - Validation state: Valid
+2025-06-03 20:12:03 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.Update (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.NoContentResult" in 25.6733ms.
+2025-06-03 20:12:03 [Information] Executing StatusCodeResult, setting HTTP status code 204
+2025-06-03 20:12:03 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.Update (MedicalRecords)" in 34.4088ms
+2025-06-03 20:12:03 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.Update (MedicalRecords)"'
+2025-06-03 20:12:03 [Information] Request finished "HTTP/1.1" "PUT" "http"://"localhost:5169""""/api/Patients/3fa85f64-5717-4562-b3fc-2c963f66afa6""" - 204 null null 42.9414ms
+2025-06-03 20:12:03 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 20:12:03 [Information] CORS policy execution successful.
+2025-06-03 20:12:03 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - 204 null null 0.4254ms
+2025-06-03 20:12:03 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 20:12:03 [Information] CORS policy execution successful.
+2025-06-03 20:12:03 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 20:12:03 [Information] Route matched with "{action = \"GetAll\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll()" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 20:12:03 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" - Validation state: Valid
+2025-06-03 20:12:03 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 0.7535ms.
+2025-06-03 20:12:03 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[MedicalRecords.Domain.Models.Patient, MedicalRecords, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2025-06-03 20:12:03 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" in 2.9957ms
+2025-06-03 20:12:03 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 20:12:03 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 200 null "application/json; charset=utf-8" 5.8682ms
+2025-06-03 20:12:24 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 20:12:24 [Information] CORS policy execution successful.
+2025-06-03 20:12:24 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - 204 null null 1.2297ms
+2025-06-03 20:12:24 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 20:12:24 [Information] CORS policy execution successful.
+2025-06-03 20:12:24 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 20:12:24 [Information] Route matched with "{action = \"GetAll\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll()" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 20:12:24 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" - Validation state: Valid
+2025-06-03 20:12:24 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 0.302ms.
+2025-06-03 20:12:24 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[MedicalRecords.Domain.Models.Patient, MedicalRecords, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2025-06-03 20:12:24 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" in 1.214ms
+2025-06-03 20:12:24 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 20:12:24 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 200 null "application/json; charset=utf-8" 2.1019ms
+2025-06-03 20:12:35 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients/5afbd0fd-0760-4f03-8138-6f6ff8df5288""" - null null
+2025-06-03 20:12:35 [Information] CORS policy execution successful.
+2025-06-03 20:12:35 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients/5afbd0fd-0760-4f03-8138-6f6ff8df5288""" - 204 null null 0.876ms
+2025-06-03 20:12:35 [Information] Request starting "HTTP/1.1" "PUT" "http"://"localhost:5169""""/api/Patients/5afbd0fd-0760-4f03-8138-6f6ff8df5288""" - "application/json" 173
+2025-06-03 20:12:35 [Information] CORS policy execution successful.
+2025-06-03 20:12:35 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.Update (MedicalRecords)"'
+2025-06-03 20:12:35 [Information] Route matched with "{action = \"Update\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Update(System.Guid, MedicalRecords.Domain.Models.Patient)" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 20:12:35 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.Update (MedicalRecords)" - Validation state: Valid
+2025-06-03 20:12:35 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.Update (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.NoContentResult" in 1.6671ms.
+2025-06-03 20:12:35 [Information] Executing StatusCodeResult, setting HTTP status code 204
+2025-06-03 20:12:35 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.Update (MedicalRecords)" in 3.1599ms
+2025-06-03 20:12:35 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.Update (MedicalRecords)"'
+2025-06-03 20:12:35 [Information] Request finished "HTTP/1.1" "PUT" "http"://"localhost:5169""""/api/Patients/5afbd0fd-0760-4f03-8138-6f6ff8df5288""" - 204 null null 4.6157ms
+2025-06-03 20:12:36 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 20:12:36 [Information] CORS policy execution successful.
+2025-06-03 20:12:36 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - 204 null null 1.0814ms
+2025-06-03 20:12:36 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 20:12:36 [Information] CORS policy execution successful.
+2025-06-03 20:12:36 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 20:12:36 [Information] Route matched with "{action = \"GetAll\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll()" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 20:12:36 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" - Validation state: Valid
+2025-06-03 20:12:36 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 0.2729ms.
+2025-06-03 20:12:36 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[MedicalRecords.Domain.Models.Patient, MedicalRecords, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2025-06-03 20:12:36 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" in 1.2077ms
+2025-06-03 20:12:36 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 20:12:36 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 200 null "application/json; charset=utf-8" 2.2761ms
+2025-06-03 20:25:43 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 20:25:43 [Information] CORS policy execution successful.
+2025-06-03 20:25:43 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - 204 null null 3.0564ms
+2025-06-03 20:25:43 [Information] Request starting "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Patients""" - "application/json" 203
+2025-06-03 20:25:43 [Information] CORS policy execution successful.
+2025-06-03 20:25:43 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)"'
+2025-06-03 20:25:43 [Information] Route matched with "{action = \"Create\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(MedicalRecords.Domain.Models.Patient)" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 20:25:43 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)" - Validation state: Valid
+2025-06-03 20:25:43 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.CreatedAtActionResult" in 3.9515ms.
+2025-06-03 20:25:43 [Information] Executing "CreatedAtActionResult", writing value of type '"MedicalRecords.Domain.Models.Patient"'.
+2025-06-03 20:25:43 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)" in 22.4945ms
+2025-06-03 20:25:43 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)"'
+2025-06-03 20:25:43 [Information] Request finished "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Patients""" - 201 null "application/json; charset=utf-8" 30.9222ms
+2025-06-03 20:25:44 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 20:25:44 [Information] CORS policy execution successful.
+2025-06-03 20:25:44 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 20:25:44 [Information] Route matched with "{action = \"GetAll\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll()" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 20:25:44 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" - Validation state: Valid
+2025-06-03 20:25:44 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 0.642ms.
+2025-06-03 20:25:44 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[MedicalRecords.Domain.Models.Patient, MedicalRecords, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2025-06-03 20:25:44 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" in 2.2838ms
+2025-06-03 20:25:44 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 20:25:44 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 200 null "application/json; charset=utf-8" 4.0812ms
+2025-06-03 20:25:53 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients/c413953d-002c-4963-9390-d4e6f82d0b9b""" - null null
+2025-06-03 20:25:53 [Information] CORS policy execution successful.
+2025-06-03 20:25:53 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients/c413953d-002c-4963-9390-d4e6f82d0b9b""" - 204 null null 0.7396ms
+2025-06-03 20:25:53 [Information] Request starting "HTTP/1.1" "DELETE" "http"://"localhost:5169""""/api/Patients/c413953d-002c-4963-9390-d4e6f82d0b9b""" - null null
+2025-06-03 20:25:53 [Information] CORS policy execution successful.
+2025-06-03 20:25:53 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.Delete (MedicalRecords)"'
+2025-06-03 20:25:53 [Information] Route matched with "{action = \"Delete\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Delete(System.Guid)" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 20:25:53 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.Delete (MedicalRecords)" - Validation state: Valid
+2025-06-03 20:25:53 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.Delete (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.NoContentResult" in 6.5535ms.
+2025-06-03 20:25:53 [Information] Executing StatusCodeResult, setting HTTP status code 204
+2025-06-03 20:25:53 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.Delete (MedicalRecords)" in 7.7293ms
+2025-06-03 20:25:53 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.Delete (MedicalRecords)"'
+2025-06-03 20:25:53 [Information] Request finished "HTTP/1.1" "DELETE" "http"://"localhost:5169""""/api/Patients/c413953d-002c-4963-9390-d4e6f82d0b9b""" - 204 null null 15.1241ms
+2025-06-03 20:25:53 [Information] Request starting "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 20:25:53 [Information] CORS policy execution successful.
+2025-06-03 20:25:53 [Information] Request finished "HTTP/1.1" "OPTIONS" "http"://"localhost:5169""""/api/Patients""" - 204 null null 0.2168ms
+2025-06-03 20:25:53 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-03 20:25:53 [Information] CORS policy execution successful.
+2025-06-03 20:25:53 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 20:25:53 [Information] Route matched with "{action = \"GetAll\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll()" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-03 20:25:53 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" - Validation state: Valid
+2025-06-03 20:25:53 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 0.1953ms.
+2025-06-03 20:25:53 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[MedicalRecords.Domain.Models.Patient, MedicalRecords, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2025-06-03 20:25:53 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" in 0.6947ms
+2025-06-03 20:25:53 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-03 20:25:53 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 200 null "application/json; charset=utf-8" 1.3766ms

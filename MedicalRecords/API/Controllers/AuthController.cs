@@ -15,7 +15,7 @@ public class AuthController : ControllerBase
 
     public AuthController(IConfiguration config)
     {
-        _config = config;
+        _config = config ?? throw new ArgumentNullException(nameof(config));
     }
 
     [HttpPost("token")]

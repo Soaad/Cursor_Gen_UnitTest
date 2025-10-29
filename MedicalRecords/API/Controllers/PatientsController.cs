@@ -19,8 +19,8 @@ public class PatientsController: ControllerBase
     public PatientsController(IPatientService service,ILogger<PatientsController> logger)
     
     {
-        _service = service;
-        _logger = logger;
+        _service = service ?? throw new ArgumentNullException(nameof(service));
+        _logger = logger ?? throw new ArgumentNullException(nameof(logger));
     }
     [HttpGet]
     public async Task<IActionResult> GetAll()

@@ -15,10 +15,10 @@ public class PatientService: IPatientService
 
     public PatientService(IPatientRepository repository, ILogger <PatientService> logger, HttpClient httpClient, IHttpContextAccessor httpContextAccessor)
     {
-        _repository = repository;
-        _logger = logger;
-        _httpClient = httpClient;
-        _httpContextAccessor = httpContextAccessor;
+        _repository = repository ?? throw new ArgumentNullException(nameof(repository));
+        _logger = logger ?? throw new ArgumentNullException(nameof(logger));
+        _httpClient = httpClient ?? throw new ArgumentNullException(nameof(httpClient));
+        _httpContextAccessor = httpContextAccessor ?? throw new ArgumentNullException(nameof(httpContextAccessor));
     }
 
     public async Task<IEnumerable<Patient>> GetAllAsync()

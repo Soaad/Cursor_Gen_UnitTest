@@ -1,0 +1,1149 @@
+2025-06-02 01:51:54 [Information] User profile is available. Using '"/Users/soaadabdelaziz/.aspnet/DataProtection-Keys"' as key repository; keys will not be encrypted at rest.
+2025-06-02 01:51:54 [Warning] The WebRootPath was not found: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/wwwroot". Static files may be unavailable.
+2025-06-02 01:51:54 [Information] Now listening on: "http://localhost:5169"
+2025-06-02 01:51:54 [Information] Application started. Press Ctrl+C to shut down.
+2025-06-02 01:51:54 [Information] Hosting environment: "Development"
+2025-06-02 01:51:54 [Information] Content root path: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords"
+2025-06-02 01:51:55 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - null null
+2025-06-02 01:51:55 [Warning] Failed to determine the https port for redirect.
+2025-06-02 01:51:55 [Error] An unhandled exception has occurred while executing the request.
+System.ArgumentNullException: Value cannot be null. (Parameter 's')
+   at System.ArgumentNullException.Throw(String paramName)
+   at System.Text.Encoding.GetBytes(String s)
+   at Program.<>c__DisplayClass0_0.<<Main>$>b__1(JwtBearerOptions options) in /Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/Program.cs:line 35
+   at Microsoft.Extensions.Options.OptionsFactory`1.Create(String name)
+   at System.Lazy`1.ViaFactory(LazyThreadSafetyMode mode)
+   at System.Lazy`1.ExecutionAndPublication(LazyHelper executionAndPublication, Boolean useDefaultConstructor)
+   at System.Lazy`1.CreateValue()
+   at Microsoft.Extensions.Options.OptionsCache`1.GetOrAdd[TArg](String name, Func`3 createOptions, TArg factoryArgument)
+   at Microsoft.AspNetCore.Authentication.AuthenticationHandler`1.InitializeAsync(AuthenticationScheme scheme, HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationHandlerProvider.GetHandlerAsync(HttpContext context, String authenticationScheme)
+   at Microsoft.AspNetCore.Authentication.AuthenticationService.AuthenticateAsync(HttpContext context, String scheme)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-06-02 01:51:55 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - 500 null "text/html; charset=utf-8" 49.303ms
+2025-06-02 01:56:33 [Information] Application is shutting down...
+2025-06-02 01:56:35 [Information] User profile is available. Using '"/Users/soaadabdelaziz/.aspnet/DataProtection-Keys"' as key repository; keys will not be encrypted at rest.
+2025-06-02 01:56:35 [Warning] The WebRootPath was not found: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/wwwroot". Static files may be unavailable.
+2025-06-02 01:56:35 [Information] Now listening on: "http://localhost:5169"
+2025-06-02 01:56:35 [Information] Application started. Press Ctrl+C to shut down.
+2025-06-02 01:56:35 [Information] Hosting environment: "Development"
+2025-06-02 01:56:35 [Information] Content root path: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords"
+2025-06-02 01:56:35 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - null null
+2025-06-02 01:56:35 [Warning] Failed to determine the https port for redirect.
+2025-06-02 01:56:35 [Error] An unhandled exception has occurred while executing the request.
+System.ArgumentNullException: Value cannot be null. (Parameter 's')
+   at System.ArgumentNullException.Throw(String paramName)
+   at System.Text.Encoding.GetBytes(String s)
+   at Program.<>c__DisplayClass0_0.<<Main>$>b__1(JwtBearerOptions options) in /Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/Program.cs:line 35
+   at Microsoft.Extensions.Options.OptionsFactory`1.Create(String name)
+   at System.Lazy`1.ViaFactory(LazyThreadSafetyMode mode)
+   at System.Lazy`1.ExecutionAndPublication(LazyHelper executionAndPublication, Boolean useDefaultConstructor)
+   at System.Lazy`1.CreateValue()
+   at Microsoft.Extensions.Options.OptionsCache`1.GetOrAdd[TArg](String name, Func`3 createOptions, TArg factoryArgument)
+   at Microsoft.AspNetCore.Authentication.AuthenticationHandler`1.InitializeAsync(AuthenticationScheme scheme, HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationHandlerProvider.GetHandlerAsync(HttpContext context, String authenticationScheme)
+   at Microsoft.AspNetCore.Authentication.AuthenticationService.AuthenticateAsync(HttpContext context, String scheme)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-06-02 01:56:35 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - 500 null "text/html; charset=utf-8" 37.3312ms
+2025-06-02 01:58:45 [Information] Application is shutting down...
+2025-06-02 01:58:48 [Information] User profile is available. Using '"/Users/soaadabdelaziz/.aspnet/DataProtection-Keys"' as key repository; keys will not be encrypted at rest.
+2025-06-02 01:58:48 [Warning] The WebRootPath was not found: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/wwwroot". Static files may be unavailable.
+2025-06-02 01:58:48 [Information] Now listening on: "http://localhost:5169"
+2025-06-02 01:58:48 [Information] Application started. Press Ctrl+C to shut down.
+2025-06-02 01:58:48 [Information] Hosting environment: "Development"
+2025-06-02 01:58:48 [Information] Content root path: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords"
+2025-06-02 01:58:48 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - null null
+2025-06-02 01:58:48 [Warning] Failed to determine the https port for redirect.
+2025-06-02 01:58:48 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - 404 0 null 38.9665ms
+2025-06-02 01:58:48 [Information] Request reached the end of the middleware pipeline without being handled by application code. Request path: "GET" "http"://"localhost:5169""""/", Response status code: 404
+2025-06-02 02:01:18 [Information] Application is shutting down...
+2025-06-02 02:01:21 [Information] User profile is available. Using '"/Users/soaadabdelaziz/.aspnet/DataProtection-Keys"' as key repository; keys will not be encrypted at rest.
+2025-06-02 02:01:21 [Warning] The WebRootPath was not found: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/wwwroot". Static files may be unavailable.
+2025-06-02 02:01:21 [Information] Now listening on: "http://localhost:5169"
+2025-06-02 02:01:21 [Information] Application started. Press Ctrl+C to shut down.
+2025-06-02 02:01:21 [Information] Hosting environment: "Development"
+2025-06-02 02:01:21 [Information] Content root path: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords"
+2025-06-02 02:01:21 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - null null
+2025-06-02 02:01:21 [Warning] Failed to determine the https port for redirect.
+2025-06-02 02:01:22 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - 404 0 null 52.6971ms
+2025-06-02 02:01:22 [Information] Request reached the end of the middleware pipeline without being handled by application code. Request path: "GET" "http"://"localhost:5169""""/", Response status code: 404
+2025-06-02 02:01:52 [Information] Application is shutting down...
+2025-06-02 02:01:54 [Information] User profile is available. Using '"/Users/soaadabdelaziz/.aspnet/DataProtection-Keys"' as key repository; keys will not be encrypted at rest.
+2025-06-02 02:01:54 [Warning] The WebRootPath was not found: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/wwwroot". Static files may be unavailable.
+2025-06-02 02:01:54 [Information] Now listening on: "http://localhost:5169"
+2025-06-02 02:01:54 [Information] Application started. Press Ctrl+C to shut down.
+2025-06-02 02:01:54 [Information] Hosting environment: "Development"
+2025-06-02 02:01:54 [Information] Content root path: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords"
+2025-06-02 02:01:54 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - null null
+2025-06-02 02:01:54 [Warning] Failed to determine the https port for redirect.
+2025-06-02 02:01:54 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - 404 0 null 36.1621ms
+2025-06-02 02:01:54 [Information] Request reached the end of the middleware pipeline without being handled by application code. Request path: "GET" "http"://"localhost:5169""""/", Response status code: 404
+2025-06-02 02:02:47 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger""" - null null
+2025-06-02 02:02:47 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger""" - 301 0 null 2.6101ms
+2025-06-02 02:02:47 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/index.html""" - null null
+2025-06-02 02:02:47 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/index.html""" - 200 null "text/html;charset=utf-8" 44.4365ms
+2025-06-02 02:02:47 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/swagger-ui.css""" - null null
+2025-06-02 02:02:47 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/swagger-ui-standalone-preset.js""" - null null
+2025-06-02 02:02:47 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/swagger-ui-bundle.js""" - null null
+2025-06-02 02:02:47 [Information] Sending file. Request path: '"/swagger-ui.css"'. Physical path: '"N/A"'
+2025-06-02 02:02:47 [Information] Sending file. Request path: '"/swagger-ui-standalone-preset.js"'. Physical path: '"N/A"'
+2025-06-02 02:02:47 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/swagger-ui-standalone-preset.js""" - 200 230280 "text/javascript" 11.3841ms
+2025-06-02 02:02:47 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/swagger-ui.css""" - 200 152034 "text/css" 12.1863ms
+2025-06-02 02:02:47 [Information] Sending file. Request path: '"/swagger-ui-bundle.js"'. Physical path: '"N/A"'
+2025-06-02 02:02:47 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/swagger-ui-bundle.js""" - 200 1456926 "text/javascript" 12.1957ms
+2025-06-02 02:02:47 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/favicon-32x32.png""" - null null
+2025-06-02 02:02:47 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/v1/swagger.json""" - null null
+2025-06-02 02:02:47 [Information] Sending file. Request path: '"/favicon-32x32.png"'. Physical path: '"N/A"'
+2025-06-02 02:02:47 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/favicon-32x32.png""" - 200 628 "image/png" 0.3281ms
+2025-06-02 02:02:47 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/v1/swagger.json""" - 200 null "application/json;charset=utf-8" 52.6627ms
+2025-06-02 02:07:17 [Information] Application is shutting down...
+2025-06-02 02:07:32 [Information] User profile is available. Using '"/Users/soaadabdelaziz/.aspnet/DataProtection-Keys"' as key repository; keys will not be encrypted at rest.
+2025-06-02 02:07:32 [Warning] The WebRootPath was not found: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/wwwroot". Static files may be unavailable.
+2025-06-02 02:07:32 [Information] Now listening on: "http://localhost:5169"
+2025-06-02 02:07:32 [Information] Application started. Press Ctrl+C to shut down.
+2025-06-02 02:07:32 [Information] Hosting environment: "Development"
+2025-06-02 02:07:32 [Information] Content root path: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords"
+2025-06-02 02:07:32 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - null null
+2025-06-02 02:07:32 [Warning] Failed to determine the https port for redirect.
+2025-06-02 02:07:32 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - 404 0 null 53.0492ms
+2025-06-02 02:07:32 [Information] Request reached the end of the middleware pipeline without being handled by application code. Request path: "GET" "http"://"localhost:5169""""/", Response status code: 404
+2025-06-02 02:07:40 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/index.html""" - null null
+2025-06-02 02:07:40 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/index.html""" - 200 null "text/html;charset=utf-8" 53.8628ms
+2025-06-02 02:07:40 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/v1/swagger.json""" - null null
+2025-06-02 02:07:40 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/v1/swagger.json""" - 200 null "application/json;charset=utf-8" 57.9052ms
+2025-06-02 02:07:46 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-02 02:07:46 [Information] Authorization failed. "These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user."
+2025-06-02 02:07:46 [Information] AuthenticationScheme: "Bearer" was challenged.
+2025-06-02 02:07:46 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 401 0 null 11.3447ms
+2025-06-02 02:07:47 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-02 02:07:47 [Information] Authorization failed. "These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user."
+2025-06-02 02:07:47 [Information] AuthenticationScheme: "Bearer" was challenged.
+2025-06-02 02:07:47 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 401 0 null 4.6953ms
+2025-06-02 02:10:31 [Information] Application is shutting down...
+2025-06-02 02:10:33 [Information] User profile is available. Using '"/Users/soaadabdelaziz/.aspnet/DataProtection-Keys"' as key repository; keys will not be encrypted at rest.
+2025-06-02 02:10:33 [Warning] The WebRootPath was not found: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/wwwroot". Static files may be unavailable.
+2025-06-02 02:10:33 [Information] Now listening on: "http://localhost:5169"
+2025-06-02 02:10:34 [Information] Application started. Press Ctrl+C to shut down.
+2025-06-02 02:10:34 [Information] Hosting environment: "Development"
+2025-06-02 02:10:34 [Information] Content root path: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords"
+2025-06-02 02:10:34 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - null null
+2025-06-02 02:10:34 [Warning] Failed to determine the https port for redirect.
+2025-06-02 02:10:34 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - 404 0 null 35.4036ms
+2025-06-02 02:10:34 [Information] Request reached the end of the middleware pipeline without being handled by application code. Request path: "GET" "http"://"localhost:5169""""/", Response status code: 404
+2025-06-02 02:10:37 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/index.html""" - null null
+2025-06-02 02:10:37 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/index.html""" - 200 null "text/html;charset=utf-8" 59.3975ms
+2025-06-02 02:10:37 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/v1/swagger.json""" - null null
+2025-06-02 02:10:37 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/v1/swagger.json""" - 200 null "application/json;charset=utf-8" 53.8505ms
+2025-06-02 02:11:50 [Information] Application is shutting down...
+2025-06-02 02:11:53 [Information] User profile is available. Using '"/Users/soaadabdelaziz/.aspnet/DataProtection-Keys"' as key repository; keys will not be encrypted at rest.
+2025-06-02 02:11:53 [Warning] The WebRootPath was not found: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/wwwroot". Static files may be unavailable.
+2025-06-02 02:11:53 [Information] Now listening on: "http://localhost:5169"
+2025-06-02 02:11:53 [Information] Application started. Press Ctrl+C to shut down.
+2025-06-02 02:11:53 [Information] Hosting environment: "Development"
+2025-06-02 02:11:53 [Information] Content root path: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords"
+2025-06-02 02:11:53 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - null null
+2025-06-02 02:11:53 [Warning] Failed to determine the https port for redirect.
+2025-06-02 02:11:53 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - 404 0 null 39.9221ms
+2025-06-02 02:11:53 [Information] Request reached the end of the middleware pipeline without being handled by application code. Request path: "GET" "http"://"localhost:5169""""/", Response status code: 404
+2025-06-02 02:11:57 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/index.html""" - null null
+2025-06-02 02:11:57 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/index.html""" - 200 null "text/html;charset=utf-8" 53.2881ms
+2025-06-02 02:11:57 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/v1/swagger.json""" - null null
+2025-06-02 02:11:57 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/v1/swagger.json""" - 200 null "application/json;charset=utf-8" 51.2238ms
+2025-06-02 02:12:34 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-02 02:12:34 [Information] Authorization failed. "These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user."
+2025-06-02 02:12:34 [Information] AuthenticationScheme: "Bearer" was challenged.
+2025-06-02 02:12:34 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 401 0 null 12.169ms
+2025-06-02 02:12:39 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-02 02:12:39 [Information] Authorization failed. "These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user."
+2025-06-02 02:12:39 [Information] AuthenticationScheme: "Bearer" was challenged.
+2025-06-02 02:12:39 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 401 0 null 5.8666ms
+2025-06-02 02:14:05 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-02 02:14:05 [Information] Authorization failed. "These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user."
+2025-06-02 02:14:05 [Information] AuthenticationScheme: "Bearer" was challenged.
+2025-06-02 02:14:05 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 401 0 null 2.5761ms
+2025-06-02 02:16:45 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-02 02:16:45 [Information] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenSignatureKeyNotFoundException: IDX10503: Signature validation failed. Token does not have a kid. Keys tried: '[PII of type 'System.Text.StringBuilder' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'. Number of keys in TokenValidationParameters: '1'. 
+Number of keys in Configuration: '0'. 
+Exceptions caught:
+ '[PII of type 'System.Text.StringBuilder' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'.
+token: '[PII of type 'Microsoft.IdentityModel.JsonWebTokens.JsonWebToken' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'. See https://aka.ms/IDX10503 for details.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateSignature(JsonWebToken jwtToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateSignatureAndIssuerSecurityKey(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-06-02 02:16:45 [Information] "Bearer" was not authenticated. Failure message: "IDX10503: Signature validation failed. Token does not have a kid. Keys tried: '[PII of type 'System.Text.StringBuilder' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'. Number of keys in TokenValidationParameters: '1'. 
+Number of keys in Configuration: '0'. 
+Exceptions caught:
+ '[PII of type 'System.Text.StringBuilder' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'.
+token: '[PII of type 'Microsoft.IdentityModel.JsonWebTokens.JsonWebToken' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'. See https://aka.ms/IDX10503 for details."
+2025-06-02 02:16:45 [Information] Authorization failed. "These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user."
+2025-06-02 02:16:45 [Information] AuthenticationScheme: "Bearer" was challenged.
+2025-06-02 02:16:45 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 401 0 null 53.058ms
+2025-06-02 02:17:09 [Information] Application is shutting down...
+2025-06-02 02:25:09 [Information] User profile is available. Using '"/Users/soaadabdelaziz/.aspnet/DataProtection-Keys"' as key repository; keys will not be encrypted at rest.
+2025-06-02 02:25:09 [Warning] The WebRootPath was not found: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/wwwroot". Static files may be unavailable.
+2025-06-02 02:25:09 [Information] Now listening on: "http://localhost:5169"
+2025-06-02 02:25:09 [Information] Application started. Press Ctrl+C to shut down.
+2025-06-02 02:25:09 [Information] Hosting environment: "Development"
+2025-06-02 02:25:09 [Information] Content root path: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords"
+2025-06-02 02:25:10 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - null null
+2025-06-02 02:25:10 [Warning] Failed to determine the https port for redirect.
+2025-06-02 02:25:10 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - 404 0 null 40.1779ms
+2025-06-02 02:25:10 [Information] Request reached the end of the middleware pipeline without being handled by application code. Request path: "GET" "http"://"localhost:5169""""/", Response status code: 404
+2025-06-02 02:25:14 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-02 02:25:14 [Information] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenSignatureKeyNotFoundException: IDX10503: Signature validation failed. Token does not have a kid. Keys tried: '[PII of type 'System.Text.StringBuilder' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'. Number of keys in TokenValidationParameters: '1'. 
+Number of keys in Configuration: '0'. 
+Exceptions caught:
+ '[PII of type 'System.Text.StringBuilder' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'.
+token: '[PII of type 'Microsoft.IdentityModel.JsonWebTokens.JsonWebToken' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'. See https://aka.ms/IDX10503 for details.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateSignature(JsonWebToken jwtToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateSignatureAndIssuerSecurityKey(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-06-02 02:25:14 [Information] "Bearer" was not authenticated. Failure message: "IDX10503: Signature validation failed. Token does not have a kid. Keys tried: '[PII of type 'System.Text.StringBuilder' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'. Number of keys in TokenValidationParameters: '1'. 
+Number of keys in Configuration: '0'. 
+Exceptions caught:
+ '[PII of type 'System.Text.StringBuilder' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'.
+token: '[PII of type 'Microsoft.IdentityModel.JsonWebTokens.JsonWebToken' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'. See https://aka.ms/IDX10503 for details."
+2025-06-02 02:25:14 [Information] Authorization failed. "These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user."
+2025-06-02 02:25:14 [Information] AuthenticationScheme: "Bearer" was challenged.
+2025-06-02 02:25:14 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 401 0 null 65.7307ms
+2025-06-02 02:25:16 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-02 02:25:16 [Information] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenSignatureKeyNotFoundException: IDX10503: Signature validation failed. Token does not have a kid. Keys tried: '[PII of type 'System.Text.StringBuilder' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'. Number of keys in TokenValidationParameters: '1'. 
+Number of keys in Configuration: '0'. 
+Exceptions caught:
+ '[PII of type 'System.Text.StringBuilder' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'.
+token: '[PII of type 'Microsoft.IdentityModel.JsonWebTokens.JsonWebToken' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'. See https://aka.ms/IDX10503 for details.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateSignature(JsonWebToken jwtToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateSignatureAndIssuerSecurityKey(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-06-02 02:25:16 [Information] "Bearer" was not authenticated. Failure message: "IDX10503: Signature validation failed. Token does not have a kid. Keys tried: '[PII of type 'System.Text.StringBuilder' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'. Number of keys in TokenValidationParameters: '1'. 
+Number of keys in Configuration: '0'. 
+Exceptions caught:
+ '[PII of type 'System.Text.StringBuilder' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'.
+token: '[PII of type 'Microsoft.IdentityModel.JsonWebTokens.JsonWebToken' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'. See https://aka.ms/IDX10503 for details."
+2025-06-02 02:25:16 [Information] Authorization failed. "These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user."
+2025-06-02 02:25:16 [Information] AuthenticationScheme: "Bearer" was challenged.
+2025-06-02 02:25:16 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 401 0 null 9.6877ms
+2025-06-02 02:25:38 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-02 02:25:38 [Information] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+ ---> System.ArgumentException: IDX14102: Unable to decode the header '[PII of type 'Microsoft.IdentityModel.Logging.SecurityArtifact' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]' as Base64Url encoded string.
+ ---> System.FormatException: IDX10400: Unable to decode: '[PII of type 'System.String' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]' as Base64url encoded string.
+   at Microsoft.IdentityModel.Tokens.Base64UrlEncoding.ValidateAndGetOutputSize(String inputString, Int32 offset, Int32 length)
+   at Microsoft.IdentityModel.Tokens.Base64UrlEncoding.Decode[T](String input, Int32 offset, Int32 length, Func`3 action)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.CreateClaimSet(String rawString, Int32 startIndex, Int32 length, Func`3 action)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   --- End of inner exception stack trace ---
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+   --- End of inner exception stack trace ---
+2025-06-02 02:25:38 [Information] "Bearer" was not authenticated. Failure message: "IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'."
+2025-06-02 02:25:38 [Information] Authorization failed. "These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user."
+2025-06-02 02:25:38 [Information] AuthenticationScheme: "Bearer" was challenged.
+2025-06-02 02:25:38 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 401 0 null 4.3575ms
+2025-06-02 02:27:20 [Information] Application is shutting down...
+2025-06-02 02:27:22 [Information] User profile is available. Using '"/Users/soaadabdelaziz/.aspnet/DataProtection-Keys"' as key repository; keys will not be encrypted at rest.
+2025-06-02 02:27:22 [Warning] The WebRootPath was not found: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/wwwroot". Static files may be unavailable.
+2025-06-02 02:27:22 [Information] Now listening on: "http://localhost:5169"
+2025-06-02 02:27:22 [Information] Application started. Press Ctrl+C to shut down.
+2025-06-02 02:27:22 [Information] Hosting environment: "Development"
+2025-06-02 02:27:22 [Information] Content root path: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords"
+2025-06-02 02:27:22 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - null null
+2025-06-02 02:27:22 [Warning] Failed to determine the https port for redirect.
+2025-06-02 02:27:22 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - 404 0 null 31.6932ms
+2025-06-02 02:27:22 [Information] Request reached the end of the middleware pipeline without being handled by application code. Request path: "GET" "http"://"localhost:5169""""/", Response status code: 404
+2025-06-02 02:27:26 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/index.html""" - null null
+2025-06-02 02:27:26 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/index.html""" - 200 null "text/html;charset=utf-8" 48.2344ms
+2025-06-02 02:27:26 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/v1/swagger.json""" - null null
+2025-06-02 02:27:26 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/v1/swagger.json""" - 200 null "application/json;charset=utf-8" 50.9776ms
+2025-06-02 02:27:48 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-02 02:27:48 [Information] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+ ---> System.ArgumentException: IDX14102: Unable to decode the header '[PII of type 'Microsoft.IdentityModel.Logging.SecurityArtifact' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]' as Base64Url encoded string.
+ ---> System.FormatException: IDX10400: Unable to decode: '[PII of type 'System.String' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]' as Base64url encoded string.
+   at Microsoft.IdentityModel.Tokens.Base64UrlEncoding.ValidateAndGetOutputSize(String inputString, Int32 offset, Int32 length)
+   at Microsoft.IdentityModel.Tokens.Base64UrlEncoding.Decode[T](String input, Int32 offset, Int32 length, Func`3 action)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.CreateClaimSet(String rawString, Int32 startIndex, Int32 length, Func`3 action)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   --- End of inner exception stack trace ---
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+   --- End of inner exception stack trace ---
+2025-06-02 02:27:48 [Information] "Bearer" was not authenticated. Failure message: "IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'."
+2025-06-02 02:27:48 [Information] Authorization failed. "These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user."
+2025-06-02 02:27:48 [Information] AuthenticationScheme: "Bearer" was challenged.
+2025-06-02 02:27:48 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 401 0 null 39.2935ms
+2025-06-02 02:30:13 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-02 02:30:13 [Information] Authorization failed. "These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user."
+2025-06-02 02:30:13 [Information] AuthenticationScheme: "Bearer" was challenged.
+2025-06-02 02:30:13 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 401 0 null 3.9512ms
+2025-06-02 02:32:05 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-02 02:32:05 [Information] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenSignatureKeyNotFoundException: IDX10503: Signature validation failed. Token does not have a kid. Keys tried: '[PII of type 'System.Text.StringBuilder' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'. Number of keys in TokenValidationParameters: '1'. 
+Number of keys in Configuration: '0'. 
+Exceptions caught:
+ '[PII of type 'System.Text.StringBuilder' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'.
+token: '[PII of type 'Microsoft.IdentityModel.JsonWebTokens.JsonWebToken' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'. See https://aka.ms/IDX10503 for details.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateSignature(JsonWebToken jwtToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateSignatureAndIssuerSecurityKey(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-06-02 02:32:05 [Information] "Bearer" was not authenticated. Failure message: "IDX10503: Signature validation failed. Token does not have a kid. Keys tried: '[PII of type 'System.Text.StringBuilder' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'. Number of keys in TokenValidationParameters: '1'. 
+Number of keys in Configuration: '0'. 
+Exceptions caught:
+ '[PII of type 'System.Text.StringBuilder' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'.
+token: '[PII of type 'Microsoft.IdentityModel.JsonWebTokens.JsonWebToken' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'. See https://aka.ms/IDX10503 for details."
+2025-06-02 02:32:05 [Information] Authorization failed. "These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user."
+2025-06-02 02:32:05 [Information] AuthenticationScheme: "Bearer" was challenged.
+2025-06-02 02:32:05 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 401 0 null 25.6677ms
+2025-06-02 02:34:59 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-02 02:34:59 [Information] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenSignatureKeyNotFoundException: IDX10503: Signature validation failed. Token does not have a kid. Keys tried: '[PII of type 'System.Text.StringBuilder' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'. Number of keys in TokenValidationParameters: '1'. 
+Number of keys in Configuration: '0'. 
+Exceptions caught:
+ '[PII of type 'System.Text.StringBuilder' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'.
+token: '[PII of type 'Microsoft.IdentityModel.JsonWebTokens.JsonWebToken' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'. See https://aka.ms/IDX10503 for details.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateSignature(JsonWebToken jwtToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateSignatureAndIssuerSecurityKey(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-06-02 02:34:59 [Information] "Bearer" was not authenticated. Failure message: "IDX10503: Signature validation failed. Token does not have a kid. Keys tried: '[PII of type 'System.Text.StringBuilder' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'. Number of keys in TokenValidationParameters: '1'. 
+Number of keys in Configuration: '0'. 
+Exceptions caught:
+ '[PII of type 'System.Text.StringBuilder' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'.
+token: '[PII of type 'Microsoft.IdentityModel.JsonWebTokens.JsonWebToken' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'. See https://aka.ms/IDX10503 for details."
+2025-06-02 02:34:59 [Information] Authorization failed. "These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user."
+2025-06-02 02:34:59 [Information] AuthenticationScheme: "Bearer" was challenged.
+2025-06-02 02:34:59 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 401 0 null 3.4688ms
+2025-06-02 02:40:24 [Information] Application is shutting down...
+2025-06-02 13:52:15 [Warning] The WebRootPath was not found: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/wwwroot". Static files may be unavailable.
+2025-06-02 13:52:15 [Information] Now listening on: "http://localhost:5169"
+2025-06-02 13:52:15 [Information] Application started. Press Ctrl+C to shut down.
+2025-06-02 13:52:15 [Information] Hosting environment: "Development"
+2025-06-02 13:52:15 [Information] Content root path: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords"
+2025-06-02 13:52:16 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - null null
+2025-06-02 13:52:16 [Warning] Failed to determine the https port for redirect.
+2025-06-02 13:52:16 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - 404 0 null 37.1015ms
+2025-06-02 13:52:16 [Information] Request reached the end of the middleware pipeline without being handled by application code. Request path: "GET" "http"://"localhost:5169""""/", Response status code: 404
+2025-06-02 13:52:22 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/index.html""" - null null
+2025-06-02 13:52:22 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/index.html""" - 200 null "text/html;charset=utf-8" 50.1647ms
+2025-06-02 13:52:22 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/v1/swagger.json""" - null null
+2025-06-02 13:52:22 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/v1/swagger.json""" - 200 null "application/json;charset=utf-8" 51.4255ms
+2025-06-02 13:52:29 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-02 13:52:29 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-02 13:52:29 [Information] Route matched with "{action = \"GetAll\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll()" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-02 13:52:29 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" - Validation state: Valid
+2025-06-02 13:52:29 [Error] Database error occurred while retrieving patients.
+Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 1: 'no such table: Patients'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteCommand.PrepareAndEnumerateStatements()+MoveNext()
+   at Microsoft.Data.Sqlite.SqliteCommand.GetStatements()+MoveNext()
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Dapper.SqlMapper.ExecuteReaderWithFlagsFallback(IDbCommand cmd, Boolean wasClosed, CommandBehavior behavior) in /_/Dapper/SqlMapper.cs:line 1185
+   at Dapper.SqlMapper.QueryImpl[T](IDbConnection cnn, CommandDefinition command, Type effectiveType)+MoveNext() in /_/Dapper/SqlMapper.cs:line 1213
+   at System.Collections.Generic.List`1..ctor(IEnumerable`1 collection)
+   at System.Linq.Enumerable.ToList[TSource](IEnumerable`1 source)
+   at Dapper.SqlMapper.Query[T](IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Boolean buffered, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 844
+   at MedicalRecords.Infrastructure.Repositories.PatientRepository.GetAllAsync() in /Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/Infrastructure/Repositories/PatientRepository.cs:line 28
+2025-06-02 13:52:29 [Error] Unexpected error in Patientervice.
+System.Exception: Database error. Please try again later.
+   at MedicalRecords.Infrastructure.Repositories.PatientRepository.GetAllAsync() in /Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/Infrastructure/Repositories/PatientRepository.cs:line 42
+   at MedicalRecords.Application.PatientService.GetAllAsync() in /Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/Application/PatientService.cs:line 22
+2025-06-02 13:52:29 [Error] Error fetching patients.
+System.Exception: An error occurred while retrieving  Patients.
+   at MedicalRecords.Application.PatientService.GetAllAsync() in /Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/Application/PatientService.cs:line 28
+   at MedicalRecords.API.Controllers.PatientsController.GetAll() in /Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/API/Controllers/PatientsController.cs:line 31
+2025-06-02 13:52:29 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.ObjectResult" in 33.3761ms.
+2025-06-02 13:52:29 [Information] Executing "ObjectResult", writing value of type '"<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]"'.
+2025-06-02 13:52:29 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" in 288.38ms
+2025-06-02 13:52:29 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-02 13:52:29 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 500 null "application/json; charset=utf-8" 307.7472ms
+2025-06-02 13:55:16 [Information] Application is shutting down...
+2025-06-02 13:55:21 [Warning] The WebRootPath was not found: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/wwwroot". Static files may be unavailable.
+2025-06-02 13:55:21 [Information] Now listening on: "http://localhost:5169"
+2025-06-02 13:55:21 [Information] Application started. Press Ctrl+C to shut down.
+2025-06-02 13:55:21 [Information] Hosting environment: "Development"
+2025-06-02 13:55:21 [Information] Content root path: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords"
+2025-06-02 13:55:21 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - null null
+2025-06-02 13:55:21 [Warning] Failed to determine the https port for redirect.
+2025-06-02 13:55:21 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - 404 0 null 44.9325ms
+2025-06-02 13:55:21 [Information] Request reached the end of the middleware pipeline without being handled by application code. Request path: "GET" "http"://"localhost:5169""""/", Response status code: 404
+2025-06-02 13:55:30 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-02 13:55:30 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-02 13:55:30 [Information] Route matched with "{action = \"GetAll\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll()" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-02 13:55:30 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" - Validation state: Valid
+2025-06-02 13:55:30 [Error] Database error occurred while retrieving patients.
+Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 1: 'no such table: Patients'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteCommand.PrepareAndEnumerateStatements()+MoveNext()
+   at Microsoft.Data.Sqlite.SqliteCommand.GetStatements()+MoveNext()
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Dapper.SqlMapper.ExecuteReaderWithFlagsFallback(IDbCommand cmd, Boolean wasClosed, CommandBehavior behavior) in /_/Dapper/SqlMapper.cs:line 1185
+   at Dapper.SqlMapper.QueryImpl[T](IDbConnection cnn, CommandDefinition command, Type effectiveType)+MoveNext() in /_/Dapper/SqlMapper.cs:line 1213
+   at System.Collections.Generic.List`1..ctor(IEnumerable`1 collection)
+   at System.Linq.Enumerable.ToList[TSource](IEnumerable`1 source)
+   at Dapper.SqlMapper.Query[T](IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Boolean buffered, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 844
+   at MedicalRecords.Infrastructure.Repositories.PatientRepository.GetAllAsync() in /Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/Infrastructure/Repositories/PatientRepository.cs:line 28
+2025-06-02 13:55:30 [Error] Unexpected error in Patientervice.
+System.Exception: Database error. Please try again later.
+   at MedicalRecords.Infrastructure.Repositories.PatientRepository.GetAllAsync() in /Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/Infrastructure/Repositories/PatientRepository.cs:line 42
+   at MedicalRecords.Application.PatientService.GetAllAsync() in /Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/Application/PatientService.cs:line 22
+2025-06-02 13:55:30 [Error] Error fetching patients.
+System.Exception: An error occurred while retrieving  Patients.
+   at MedicalRecords.Application.PatientService.GetAllAsync() in /Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/Application/PatientService.cs:line 28
+   at MedicalRecords.API.Controllers.PatientsController.GetAll() in /Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/API/Controllers/PatientsController.cs:line 31
+2025-06-02 13:55:30 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.ObjectResult" in 37.007ms.
+2025-06-02 13:55:30 [Information] Executing "ObjectResult", writing value of type '"<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]"'.
+2025-06-02 13:55:30 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" in 64.2385ms
+2025-06-02 13:55:30 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-02 13:55:30 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 500 null "application/json; charset=utf-8" 84.5034ms
+2025-06-02 13:55:41 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-02 13:55:41 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-02 13:55:41 [Information] Route matched with "{action = \"GetAll\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll()" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-02 13:55:41 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" - Validation state: Valid
+2025-06-02 13:55:41 [Error] Database error occurred while retrieving patients.
+Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 1: 'no such table: Patients'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteCommand.PrepareAndEnumerateStatements()+MoveNext()
+   at Microsoft.Data.Sqlite.SqliteCommand.GetStatements()+MoveNext()
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Dapper.SqlMapper.ExecuteReaderWithFlagsFallback(IDbCommand cmd, Boolean wasClosed, CommandBehavior behavior) in /_/Dapper/SqlMapper.cs:line 1185
+   at Dapper.SqlMapper.QueryImpl[T](IDbConnection cnn, CommandDefinition command, Type effectiveType)+MoveNext() in /_/Dapper/SqlMapper.cs:line 1213
+   at System.Collections.Generic.List`1..ctor(IEnumerable`1 collection)
+   at System.Linq.Enumerable.ToList[TSource](IEnumerable`1 source)
+   at Dapper.SqlMapper.Query[T](IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Boolean buffered, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 844
+   at MedicalRecords.Infrastructure.Repositories.PatientRepository.GetAllAsync() in /Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/Infrastructure/Repositories/PatientRepository.cs:line 28
+2025-06-02 13:55:41 [Error] Unexpected error in Patientervice.
+System.Exception: Database error. Please try again later.
+   at MedicalRecords.Infrastructure.Repositories.PatientRepository.GetAllAsync() in /Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/Infrastructure/Repositories/PatientRepository.cs:line 42
+   at MedicalRecords.Application.PatientService.GetAllAsync() in /Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/Application/PatientService.cs:line 22
+2025-06-02 13:55:41 [Error] Error fetching patients.
+System.Exception: An error occurred while retrieving  Patients.
+   at MedicalRecords.Application.PatientService.GetAllAsync() in /Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/Application/PatientService.cs:line 28
+   at MedicalRecords.API.Controllers.PatientsController.GetAll() in /Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/API/Controllers/PatientsController.cs:line 31
+2025-06-02 13:55:41 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.ObjectResult" in 1.9576ms.
+2025-06-02 13:55:41 [Information] Executing "ObjectResult", writing value of type '"<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]"'.
+2025-06-02 13:55:41 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" in 3.1366ms
+2025-06-02 13:55:41 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-02 13:55:41 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 500 null "application/json; charset=utf-8" 5.356ms
+2025-06-02 13:56:11 [Information] Application is shutting down...
+2025-06-02 13:56:15 [Warning] The WebRootPath was not found: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/wwwroot". Static files may be unavailable.
+2025-06-02 13:56:15 [Information] Now listening on: "http://localhost:5169"
+2025-06-02 13:56:15 [Information] Application started. Press Ctrl+C to shut down.
+2025-06-02 13:56:15 [Information] Hosting environment: "Development"
+2025-06-02 13:56:15 [Information] Content root path: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords"
+2025-06-02 13:56:16 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - null null
+2025-06-02 13:56:16 [Warning] Failed to determine the https port for redirect.
+2025-06-02 13:56:16 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - 404 0 null 32.8935ms
+2025-06-02 13:56:16 [Information] Request reached the end of the middleware pipeline without being handled by application code. Request path: "GET" "http"://"localhost:5169""""/", Response status code: 404
+2025-06-02 13:56:20 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/index.html""" - null null
+2025-06-02 13:56:20 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/index.html""" - 200 null "text/html;charset=utf-8" 63.4396ms
+2025-06-02 13:56:20 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/v1/swagger.json""" - null null
+2025-06-02 13:56:20 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/v1/swagger.json""" - 200 null "application/json;charset=utf-8" 56.7654ms
+2025-06-02 13:56:27 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-02 13:56:27 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-02 13:56:27 [Information] Route matched with "{action = \"GetAll\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll()" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-02 13:56:27 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" - Validation state: Valid
+2025-06-02 13:56:27 [Error] Database error occurred while retrieving patients.
+Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 1: 'no such table: Patients'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteCommand.PrepareAndEnumerateStatements()+MoveNext()
+   at Microsoft.Data.Sqlite.SqliteCommand.GetStatements()+MoveNext()
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Dapper.SqlMapper.ExecuteReaderWithFlagsFallback(IDbCommand cmd, Boolean wasClosed, CommandBehavior behavior) in /_/Dapper/SqlMapper.cs:line 1185
+   at Dapper.SqlMapper.QueryImpl[T](IDbConnection cnn, CommandDefinition command, Type effectiveType)+MoveNext() in /_/Dapper/SqlMapper.cs:line 1213
+   at System.Collections.Generic.List`1..ctor(IEnumerable`1 collection)
+   at System.Linq.Enumerable.ToList[TSource](IEnumerable`1 source)
+   at Dapper.SqlMapper.Query[T](IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Boolean buffered, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 844
+   at MedicalRecords.Infrastructure.Repositories.PatientRepository.GetAllAsync() in /Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/Infrastructure/Repositories/PatientRepository.cs:line 28
+2025-06-02 13:57:46 [Error] Unexpected error in Patientervice.
+System.Exception: Database error. Please try again later.
+   at MedicalRecords.Infrastructure.Repositories.PatientRepository.GetAllAsync() in /Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/Infrastructure/Repositories/PatientRepository.cs:line 42
+   at MedicalRecords.Application.PatientService.GetAllAsync() in /Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/Application/PatientService.cs:line 22
+2025-06-02 13:58:13 [Error] Error fetching patients.
+System.Exception: An error occurred while retrieving  Patients.
+   at MedicalRecords.Application.PatientService.GetAllAsync() in /Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/Application/PatientService.cs:line 28
+   at MedicalRecords.API.Controllers.PatientsController.GetAll() in /Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/API/Controllers/PatientsController.cs:line 31
+2025-06-02 13:58:13 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.ObjectResult" in 106369.8014ms.
+2025-06-02 13:58:13 [Information] Executing "ObjectResult", writing value of type '"<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]"'.
+2025-06-02 13:58:13 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" in 106410.4003ms
+2025-06-02 13:58:13 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-02 13:58:13 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 500 null "application/json; charset=utf-8" 106428.2241ms
+2025-06-02 14:06:13 [Warning] The WebRootPath was not found: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/wwwroot". Static files may be unavailable.
+2025-06-02 14:06:13 [Information] Now listening on: "http://localhost:5169"
+2025-06-02 14:06:13 [Information] Application started. Press Ctrl+C to shut down.
+2025-06-02 14:06:13 [Information] Hosting environment: "Development"
+2025-06-02 14:06:13 [Information] Content root path: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords"
+2025-06-02 14:06:13 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - null null
+2025-06-02 14:06:13 [Warning] Failed to determine the https port for redirect.
+2025-06-02 14:06:13 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - 404 0 null 33.979ms
+2025-06-02 14:06:13 [Information] Request reached the end of the middleware pipeline without being handled by application code. Request path: "GET" "http"://"localhost:5169""""/", Response status code: 404
+2025-06-02 14:07:29 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/index.html""" - null null
+2025-06-02 14:07:29 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/index.html""" - 200 null "text/html;charset=utf-8" 48.3017ms
+2025-06-02 14:07:29 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/v1/swagger.json""" - null null
+2025-06-02 14:07:29 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/v1/swagger.json""" - 200 null "application/json;charset=utf-8" 59.4164ms
+2025-06-02 14:07:33 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-02 14:07:33 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-02 14:07:33 [Information] Route matched with "{action = \"GetAll\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll()" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-02 14:07:33 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" - Validation state: Valid
+2025-06-02 14:07:33 [Error] Database error occurred while retrieving patients.
+Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 1: 'no such table: Patients'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteCommand.PrepareAndEnumerateStatements()+MoveNext()
+   at Microsoft.Data.Sqlite.SqliteCommand.GetStatements()+MoveNext()
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Dapper.SqlMapper.ExecuteReaderWithFlagsFallback(IDbCommand cmd, Boolean wasClosed, CommandBehavior behavior) in /_/Dapper/SqlMapper.cs:line 1185
+   at Dapper.SqlMapper.QueryImpl[T](IDbConnection cnn, CommandDefinition command, Type effectiveType)+MoveNext() in /_/Dapper/SqlMapper.cs:line 1213
+   at System.Collections.Generic.List`1..ctor(IEnumerable`1 collection)
+   at System.Linq.Enumerable.ToList[TSource](IEnumerable`1 source)
+   at Dapper.SqlMapper.Query[T](IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Boolean buffered, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 844
+   at MedicalRecords.Infrastructure.Repositories.PatientRepository.GetAllAsync() in /Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/Infrastructure/Repositories/PatientRepository.cs:line 28
+2025-06-02 14:07:33 [Error] Unexpected error in Patientervice.
+System.Exception: Database error. Please try again later.
+   at MedicalRecords.Infrastructure.Repositories.PatientRepository.GetAllAsync() in /Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/Infrastructure/Repositories/PatientRepository.cs:line 42
+   at MedicalRecords.Application.PatientService.GetAllAsync() in /Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/Application/PatientService.cs:line 22
+2025-06-02 14:07:33 [Error] Error fetching patients.
+System.Exception: An error occurred while retrieving  Patients.
+   at MedicalRecords.Application.PatientService.GetAllAsync() in /Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/Application/PatientService.cs:line 28
+   at MedicalRecords.API.Controllers.PatientsController.GetAll() in /Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/API/Controllers/PatientsController.cs:line 31
+2025-06-02 14:07:33 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.ObjectResult" in 39.8004ms.
+2025-06-02 14:07:33 [Information] Executing "ObjectResult", writing value of type '"<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]"'.
+2025-06-02 14:07:33 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" in 67.4054ms
+2025-06-02 14:07:33 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-02 14:07:33 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 500 null "application/json; charset=utf-8" 86.6287ms
+2025-06-02 14:09:16 [Information] Application is shutting down...
+2025-06-02 14:09:19 [Warning] The WebRootPath was not found: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/wwwroot". Static files may be unavailable.
+2025-06-02 14:09:19 [Information] Now listening on: "http://localhost:5169"
+2025-06-02 14:09:19 [Information] Application started. Press Ctrl+C to shut down.
+2025-06-02 14:09:19 [Information] Hosting environment: "Development"
+2025-06-02 14:09:19 [Information] Content root path: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords"
+2025-06-02 14:09:19 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - null null
+2025-06-02 14:09:19 [Warning] Failed to determine the https port for redirect.
+2025-06-02 14:09:19 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - 404 0 null 31.2504ms
+2025-06-02 14:09:19 [Information] Request reached the end of the middleware pipeline without being handled by application code. Request path: "GET" "http"://"localhost:5169""""/", Response status code: 404
+2025-06-02 14:10:31 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/index.html""" - null null
+2025-06-02 14:10:31 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/index.html""" - 200 null "text/html;charset=utf-8" 47.3892ms
+2025-06-02 14:10:31 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/v1/swagger.json""" - null null
+2025-06-02 14:10:31 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/v1/swagger.json""" - 200 null "application/json;charset=utf-8" 56.8388ms
+2025-06-02 14:10:39 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-02 14:10:39 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-02 14:10:39 [Information] Route matched with "{action = \"GetAll\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll()" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-02 14:10:39 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" - Validation state: Valid
+2025-06-02 14:10:39 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 14.7045ms.
+2025-06-02 14:10:39 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[MedicalRecords.Domain.Models.Patient, MedicalRecords, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2025-06-02 14:10:39 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" in 74.5398ms
+2025-06-02 14:10:39 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-02 14:10:39 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 200 null "application/json; charset=utf-8" 95.8929ms
+2025-06-02 14:11:20 [Information] Request starting "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Patients""" - "application/json" 212
+2025-06-02 14:11:20 [Information] CORS policy execution successful.
+2025-06-02 14:11:20 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)"'
+2025-06-02 14:11:20 [Information] Route matched with "{action = \"Create\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(MedicalRecords.Domain.Models.Patient)" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-02 14:11:20 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)" - Validation state: Valid
+2025-06-02 14:11:20 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.CreatedAtActionResult" in 17.5832ms.
+2025-06-02 14:11:20 [Information] Executing "CreatedAtActionResult", writing value of type '"MedicalRecords.Domain.Models.Patient"'.
+2025-06-02 14:11:20 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)" in 49.8815ms
+2025-06-02 14:11:20 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)"'
+2025-06-02 14:11:20 [Information] Request finished "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Patients""" - 201 null "application/json; charset=utf-8" 61.1317ms
+2025-06-02 14:11:40 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients/3fa85f64-5717-4562-b3fc-2c963f66afa6""" - null null
+2025-06-02 14:11:40 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.GetById (MedicalRecords)"'
+2025-06-02 14:11:40 [Information] Route matched with "{action = \"GetById\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetById(System.Guid)" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-02 14:11:40 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.GetById (MedicalRecords)" - Validation state: Valid
+2025-06-02 14:11:40 [Warning] Patient with ID 3fa85f64-5717-4562-b3fc-2c963f66afa6 not found.
+2025-06-02 14:11:40 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.GetById (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.NotFoundObjectResult" in 4.816ms.
+2025-06-02 14:11:40 [Information] Executing "NotFoundObjectResult", writing value of type '"<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]"'.
+2025-06-02 14:11:40 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.GetById (MedicalRecords)" in 9.3079ms
+2025-06-02 14:11:40 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.GetById (MedicalRecords)"'
+2025-06-02 14:11:40 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients/3fa85f64-5717-4562-b3fc-2c963f66afa6""" - 404 null "application/json; charset=utf-8" 14.6272ms
+2025-06-02 14:15:19 [Information] Request starting "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Patients""" - "application/json" 212
+2025-06-02 14:15:19 [Information] CORS policy execution successful.
+2025-06-02 14:15:19 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)"'
+2025-06-02 14:15:19 [Information] Route matched with "{action = \"Create\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(MedicalRecords.Domain.Models.Patient)" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-02 14:15:19 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)" - Validation state: Valid
+2025-06-02 14:15:19 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.CreatedAtActionResult" in 2.4495ms.
+2025-06-02 14:15:19 [Information] Executing "CreatedAtActionResult", writing value of type '"MedicalRecords.Domain.Models.Patient"'.
+2025-06-02 14:15:19 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)" in 5.4074ms
+2025-06-02 14:15:19 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)"'
+2025-06-02 14:15:19 [Information] Request finished "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Patients""" - 201 null "application/json; charset=utf-8" 7.344ms
+2025-06-02 14:15:20 [Information] Request starting "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Patients""" - "application/json" 212
+2025-06-02 14:15:20 [Information] CORS policy execution successful.
+2025-06-02 14:15:20 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)"'
+2025-06-02 14:15:20 [Information] Route matched with "{action = \"Create\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(MedicalRecords.Domain.Models.Patient)" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-02 14:15:20 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)" - Validation state: Valid
+2025-06-02 14:15:20 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.CreatedAtActionResult" in 1.4672ms.
+2025-06-02 14:15:20 [Information] Executing "CreatedAtActionResult", writing value of type '"MedicalRecords.Domain.Models.Patient"'.
+2025-06-02 14:15:20 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)" in 6.7895ms
+2025-06-02 14:15:20 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)"'
+2025-06-02 14:15:20 [Information] Request finished "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Patients""" - 201 null "application/json; charset=utf-8" 7.4578ms
+2025-06-02 14:15:31 [Information] Application is shutting down...
+2025-06-02 14:15:37 [Warning] The WebRootPath was not found: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/wwwroot". Static files may be unavailable.
+2025-06-02 14:15:37 [Information] Now listening on: "http://localhost:5169"
+2025-06-02 14:15:37 [Information] Application started. Press Ctrl+C to shut down.
+2025-06-02 14:15:37 [Information] Hosting environment: "Development"
+2025-06-02 14:15:37 [Information] Content root path: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords"
+2025-06-02 14:15:37 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - null null
+2025-06-02 14:15:37 [Warning] Failed to determine the https port for redirect.
+2025-06-02 14:15:37 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - 404 0 null 22.8318ms
+2025-06-02 14:15:37 [Information] Request reached the end of the middleware pipeline without being handled by application code. Request path: "GET" "http"://"localhost:5169""""/", Response status code: 404
+2025-06-02 14:15:43 [Information] Request starting "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Patients""" - "application/json" 212
+2025-06-02 14:15:43 [Information] CORS policy execution successful.
+2025-06-02 14:15:43 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)"'
+2025-06-02 14:15:43 [Information] Route matched with "{action = \"Create\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(MedicalRecords.Domain.Models.Patient)" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-02 14:15:43 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)" - Validation state: Valid
+2025-06-02 14:17:16 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.CreatedAtActionResult" in 93032.8039ms.
+2025-06-02 14:17:16 [Information] Executing "CreatedAtActionResult", writing value of type '"MedicalRecords.Domain.Models.Patient"'.
+2025-06-02 14:17:16 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)" in 93169.4886ms
+2025-06-02 14:17:16 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)"'
+2025-06-02 14:17:16 [Information] Request finished "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Patients""" - 201 null "application/json; charset=utf-8" 93195.2114ms
+2025-06-02 14:17:56 [Warning] The WebRootPath was not found: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/wwwroot". Static files may be unavailable.
+2025-06-02 14:17:56 [Information] Now listening on: "http://localhost:5169"
+2025-06-02 14:17:56 [Information] Application started. Press Ctrl+C to shut down.
+2025-06-02 14:17:56 [Information] Hosting environment: "Development"
+2025-06-02 14:17:56 [Information] Content root path: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords"
+2025-06-02 14:17:56 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - null null
+2025-06-02 14:17:56 [Warning] Failed to determine the https port for redirect.
+2025-06-02 14:17:56 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - 404 0 null 32.4288ms
+2025-06-02 14:17:56 [Information] Request reached the end of the middleware pipeline without being handled by application code. Request path: "GET" "http"://"localhost:5169""""/", Response status code: 404
+2025-06-02 14:21:42 [Information] Request starting "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Patients""" - "application/json" 212
+2025-06-02 14:21:42 [Information] CORS policy execution successful.
+2025-06-02 14:21:42 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)"'
+2025-06-02 14:21:42 [Information] Route matched with "{action = \"Create\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(MedicalRecords.Domain.Models.Patient)" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-02 14:21:42 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)" - Validation state: Valid
+2025-06-02 14:23:31 [Warning] The WebRootPath was not found: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/wwwroot". Static files may be unavailable.
+2025-06-02 14:23:31 [Information] Now listening on: "http://localhost:5169"
+2025-06-02 14:23:31 [Information] Application started. Press Ctrl+C to shut down.
+2025-06-02 14:23:31 [Information] Hosting environment: "Development"
+2025-06-02 14:23:31 [Information] Content root path: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords"
+2025-06-02 14:23:32 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - null null
+2025-06-02 14:23:32 [Warning] Failed to determine the https port for redirect.
+2025-06-02 14:23:32 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - 404 0 null 31.536ms
+2025-06-02 14:23:32 [Information] Request reached the end of the middleware pipeline without being handled by application code. Request path: "GET" "http"://"localhost:5169""""/", Response status code: 404
+2025-06-02 14:28:27 [Information] Request starting "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Patients""" - "application/json" 212
+2025-06-02 14:28:27 [Information] CORS policy execution successful.
+2025-06-02 14:28:27 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)"'
+2025-06-02 14:28:27 [Information] Route matched with "{action = \"Create\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(MedicalRecords.Domain.Models.Patient)" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-02 14:28:27 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)" - Validation state: Valid
+2025-06-02 14:28:27 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.CreatedAtActionResult" in 16.5892ms.
+2025-06-02 14:28:27 [Information] Executing "CreatedAtActionResult", writing value of type '"MedicalRecords.Domain.Models.Patient"'.
+2025-06-02 14:28:27 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)" in 101.833ms
+2025-06-02 14:28:27 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.Create (MedicalRecords)"'
+2025-06-02 14:28:27 [Information] Request finished "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Patients""" - 201 null "application/json; charset=utf-8" 125.275ms
+2025-06-02 14:28:34 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients/3fa85f64-5717-4562-b3fc-2c963f66afa6""" - null null
+2025-06-02 14:28:34 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.GetById (MedicalRecords)"'
+2025-06-02 14:28:34 [Information] Route matched with "{action = \"GetById\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetById(System.Guid)" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-02 14:28:34 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.GetById (MedicalRecords)" - Validation state: Valid
+2025-06-02 14:28:34 [Error] Unexpected error occurred.
+System.Data.DataException: Error parsing column 0 (Id=3FA85F64-5717-4562-B3FC-2C963F66AFA6 - String)
+ ---> System.InvalidCastException: Invalid cast from 'System.String' to 'System.Guid'.
+   at System.Convert.DefaultToType(IConvertible value, Type targetType, IFormatProvider provider)
+   at Deserialize9a0577b8-e9fc-42db-933c-8d2e88a21053(DbDataReader)
+   --- End of inner exception stack trace ---
+   at Dapper.SqlMapper.ThrowDataException(Exception ex, Int32 index, IDataReader reader, Object value) in /_/Dapper/SqlMapper.cs:line 3966
+   at Deserialize9a0577b8-e9fc-42db-933c-8d2e88a21053(DbDataReader)
+   at Dapper.SqlMapper.QueryRowImpl[T](IDbConnection cnn, Row row, CommandDefinition& command, Type effectiveType)
+   at Dapper.SqlMapper.QueryFirstOrDefault[T](IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Nullable`1 commandTimeout, Nullable`1 commandType)
+   at MedicalRecords.Infrastructure.Repositories.PatientRepository.GetByIdAsync(Guid id)
+2025-06-02 14:28:34 [Error] Unexpected error in DriverService.
+System.Data.DataException: Error parsing column 0 (Id=3FA85F64-5717-4562-B3FC-2C963F66AFA6 - String)
+ ---> System.InvalidCastException: Invalid cast from 'System.String' to 'System.Guid'.
+   at System.Convert.DefaultToType(IConvertible value, Type targetType, IFormatProvider provider)
+   at Deserialize9a0577b8-e9fc-42db-933c-8d2e88a21053(DbDataReader)
+   --- End of inner exception stack trace ---
+   at Dapper.SqlMapper.ThrowDataException(Exception ex, Int32 index, IDataReader reader, Object value) in /_/Dapper/SqlMapper.cs:line 3966
+   at Deserialize9a0577b8-e9fc-42db-933c-8d2e88a21053(DbDataReader)
+   at Dapper.SqlMapper.QueryRowImpl[T](IDbConnection cnn, Row row, CommandDefinition& command, Type effectiveType)
+   at Dapper.SqlMapper.QueryFirstOrDefault[T](IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Nullable`1 commandTimeout, Nullable`1 commandType)
+   at MedicalRecords.Infrastructure.Repositories.PatientRepository.GetByIdAsync(Guid id)
+   at MedicalRecords.Application.PatientService.GetByIdAsync(Guid id)
+2025-06-02 14:28:34 [Error] Error fetching patient.
+System.Exception: An error occurred while retrieving the driver.
+   at MedicalRecords.Application.PatientService.GetByIdAsync(Guid id) in /Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/Application/PatientService.cs:line 53
+   at MedicalRecords.API.Controllers.PatientsController.GetById(Guid id) in /Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/API/Controllers/PatientsController.cs:line 56
+2025-06-02 14:28:34 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.GetById (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.ObjectResult" in 35.5327ms.
+2025-06-02 14:28:34 [Information] Executing "ObjectResult", writing value of type '"<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]"'.
+2025-06-02 14:28:34 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.GetById (MedicalRecords)" in 40.284ms
+2025-06-02 14:28:34 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.GetById (MedicalRecords)"'
+2025-06-02 14:28:34 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients/3fa85f64-5717-4562-b3fc-2c963f66afa6""" - 500 null "application/json; charset=utf-8" 51.5745ms
+2025-06-02 14:32:54 [Information] Application is shutting down...
+2025-06-02 14:32:57 [Warning] The WebRootPath was not found: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/wwwroot". Static files may be unavailable.
+2025-06-02 14:32:57 [Information] Now listening on: "http://localhost:5169"
+2025-06-02 14:32:57 [Information] Application started. Press Ctrl+C to shut down.
+2025-06-02 14:32:57 [Information] Hosting environment: "Development"
+2025-06-02 14:32:57 [Information] Content root path: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords"
+2025-06-02 14:32:57 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - null null
+2025-06-02 14:32:57 [Warning] Failed to determine the https port for redirect.
+2025-06-02 14:32:57 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - 404 0 null 31.7027ms
+2025-06-02 14:32:57 [Information] Request reached the end of the middleware pipeline without being handled by application code. Request path: "GET" "http"://"localhost:5169""""/", Response status code: 404
+2025-06-02 14:34:13 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients/3fa85f64-5717-4562-b3fc-2c963f66afa6""" - null null
+2025-06-02 14:34:13 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.GetById (MedicalRecords)"'
+2025-06-02 14:34:13 [Information] Route matched with "{action = \"GetById\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetById(System.Guid)" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-02 14:34:13 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.GetById (MedicalRecords)" - Validation state: Valid
+2025-06-02 14:34:13 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.GetById (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 29.7674ms.
+2025-06-02 14:34:13 [Information] Executing "OkObjectResult", writing value of type '"MedicalRecords.Domain.Models.Patient"'.
+2025-06-02 14:34:13 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.GetById (MedicalRecords)" in 82.0219ms
+2025-06-02 14:34:13 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.GetById (MedicalRecords)"'
+2025-06-02 14:34:13 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients/3fa85f64-5717-4562-b3fc-2c963f66afa6""" - 200 null "application/json; charset=utf-8" 107.7221ms
+2025-06-02 14:35:26 [Information] Request starting "HTTP/1.1" "PUT" "http"://"localhost:5169""""/api/Patients/3fa85f64-5717-4562-b3fc-2c963f66afa6""" - "application/json" 185
+2025-06-02 14:35:26 [Information] CORS policy execution successful.
+2025-06-02 14:35:26 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.Update (MedicalRecords)"'
+2025-06-02 14:35:26 [Information] Route matched with "{action = \"Update\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Update(System.Guid, MedicalRecords.Domain.Models.Patient)" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-02 14:35:26 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.Update (MedicalRecords)" - Validation state: Valid
+2025-06-02 14:35:26 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.Update (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.NoContentResult" in 7.1611ms.
+2025-06-02 14:35:26 [Information] Executing StatusCodeResult, setting HTTP status code 204
+2025-06-02 14:35:26 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.Update (MedicalRecords)" in 28.4442ms
+2025-06-02 14:35:26 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.Update (MedicalRecords)"'
+2025-06-02 14:35:26 [Information] Request finished "HTTP/1.1" "PUT" "http"://"localhost:5169""""/api/Patients/3fa85f64-5717-4562-b3fc-2c963f66afa6""" - 204 null null 36.7081ms
+2025-06-02 14:35:35 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients/3fa85f64-5717-4562-b3fc-2c963f66afa6""" - null null
+2025-06-02 14:35:35 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.GetById (MedicalRecords)"'
+2025-06-02 14:35:35 [Information] Route matched with "{action = \"GetById\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetById(System.Guid)" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-02 14:35:35 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.GetById (MedicalRecords)" - Validation state: Valid
+2025-06-02 14:35:35 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.GetById (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 0.2192ms.
+2025-06-02 14:35:35 [Information] Executing "OkObjectResult", writing value of type '"MedicalRecords.Domain.Models.Patient"'.
+2025-06-02 14:35:35 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.GetById (MedicalRecords)" in 8.1582ms
+2025-06-02 14:35:35 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.GetById (MedicalRecords)"'
+2025-06-02 14:35:35 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients/3fa85f64-5717-4562-b3fc-2c963f66afa6""" - 200 null "application/json; charset=utf-8" 8.8631ms
+2025-06-02 14:35:51 [Information] Application is shutting down...
+2025-06-02 16:27:38 [Warning] The WebRootPath was not found: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/wwwroot". Static files may be unavailable.
+2025-06-02 16:27:38 [Information] Now listening on: "http://localhost:5169"
+2025-06-02 16:27:38 [Information] Application started. Press Ctrl+C to shut down.
+2025-06-02 16:27:38 [Information] Hosting environment: "Development"
+2025-06-02 16:27:38 [Information] Content root path: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords"
+2025-06-02 16:27:38 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - null null
+2025-06-02 16:27:38 [Warning] Failed to determine the https port for redirect.
+2025-06-02 16:27:38 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - 404 0 null 43.1223ms
+2025-06-02 16:27:38 [Information] Request reached the end of the middleware pipeline without being handled by application code. Request path: "GET" "http"://"localhost:5169""""/", Response status code: 404
+2025-06-02 16:27:42 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/index.html""" - null null
+2025-06-02 16:27:42 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/index.html""" - 200 null "text/html;charset=utf-8" 49.1646ms
+2025-06-02 16:27:42 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/v1/swagger.json""" - null null
+2025-06-02 16:27:42 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/v1/swagger.json""" - 200 null "application/json;charset=utf-8" 46.6049ms
+2025-06-02 16:29:06 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-02 16:29:06 [Information] Executing endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-02 16:29:06 [Information] Route matched with "{action = \"GetAll\", controller = \"Patients\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll()" on controller "MedicalRecords.API.Controllers.PatientsController" ("MedicalRecords").
+2025-06-02 16:29:06 [Information] Executing action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" - Validation state: Valid
+2025-06-02 16:29:06 [Information] Executed action method "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 14.0745ms.
+2025-06-02 16:29:06 [Information] Executing "OkObjectResult", writing value of type '"System.Collections.Generic.List`1[[MedicalRecords.Domain.Models.Patient, MedicalRecords, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2025-06-02 16:29:06 [Information] Executed action "MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)" in 53.5601ms
+2025-06-02 16:29:06 [Information] Executed endpoint '"MedicalRecords.API.Controllers.PatientsController.GetAll (MedicalRecords)"'
+2025-06-02 16:29:06 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 200 null "application/json; charset=utf-8" 62.0252ms
+2025-06-02 16:29:30 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/medicalrecords/5afbd0fd-0760-4f03-8138-6f6ff8df5288""" - null null
+2025-06-02 16:29:30 [Information] Executing endpoint '"HTTP: GET /medicalrecords/{patientId}"'
+2025-06-02 16:29:30 [Information] Setting HTTP status code 404.
+2025-06-02 16:29:30 [Information] Executed endpoint '"HTTP: GET /medicalrecords/{patientId}"'
+2025-06-02 16:29:30 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/medicalrecords/5afbd0fd-0760-4f03-8138-6f6ff8df5288""" - 404 0 null 10.0795ms
+2025-06-02 16:29:59 [Information] Request starting "HTTP/1.1" "POST" "http"://"localhost:5169""""/medicalrecords""" - "application/json" 141
+2025-06-02 16:29:59 [Information] CORS policy execution successful.
+2025-06-02 16:29:59 [Information] Executing endpoint '"HTTP: POST /medicalrecords"'
+2025-06-02 16:29:59 [Information] Setting HTTP status code 200.
+2025-06-02 16:29:59 [Information] Writing value of type '"MedicalRecord"' as Json.
+2025-06-02 16:29:59 [Information] Executed endpoint '"HTTP: POST /medicalrecords"'
+2025-06-02 16:29:59 [Information] Request finished "HTTP/1.1" "POST" "http"://"localhost:5169""""/medicalrecords""" - 200 null "application/json; charset=utf-8" 16.1092ms
+2025-06-02 16:30:12 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/medicalrecords/5afbd0fd-0760-4f03-8138-6f6ff8df5288""" - null null
+2025-06-02 16:30:12 [Information] Executing endpoint '"HTTP: GET /medicalrecords/{patientId}"'
+2025-06-02 16:30:12 [Information] Setting HTTP status code 200.
+2025-06-02 16:30:12 [Information] Writing value of type '"MedicalRecord"' as Json.
+2025-06-02 16:30:12 [Information] Executed endpoint '"HTTP: GET /medicalrecords/{patientId}"'
+2025-06-02 16:30:12 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/medicalrecords/5afbd0fd-0760-4f03-8138-6f6ff8df5288""" - 200 null "application/json; charset=utf-8" 1.0423ms
+2025-06-02 16:32:19 [Information] Application is shutting down...
+2025-06-02 19:07:27 [Information] User profile is available. Using '"/Users/soaadabdelaziz/.aspnet/DataProtection-Keys"' as key repository; keys will not be encrypted at rest.
+2025-06-02 19:07:27 [Warning] The WebRootPath was not found: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/wwwroot". Static files may be unavailable.
+2025-06-02 19:07:27 [Information] Now listening on: "http://localhost:5169"
+2025-06-02 19:07:27 [Information] Application started. Press Ctrl+C to shut down.
+2025-06-02 19:07:27 [Information] Hosting environment: "Development"
+2025-06-02 19:07:27 [Information] Content root path: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords"
+2025-06-02 19:07:28 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - null null
+2025-06-02 19:07:28 [Warning] Failed to determine the https port for redirect.
+2025-06-02 19:07:28 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - 404 0 null 39.4543ms
+2025-06-02 19:07:28 [Information] Request reached the end of the middleware pipeline without being handled by application code. Request path: "GET" "http"://"localhost:5169""""/", Response status code: 404
+2025-06-02 19:08:02 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/index.html""" - null null
+2025-06-02 19:08:03 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/index.html""" - 200 null "text/html;charset=utf-8" 49.3606ms
+2025-06-02 19:08:03 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/v1/swagger.json""" - null null
+2025-06-02 19:08:03 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/v1/swagger.json""" - 200 null "application/json;charset=utf-8" 46.1852ms
+2025-06-02 19:08:48 [Information] Request starting "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Auth/token""" - "application/json" 51
+2025-06-02 19:08:48 [Information] CORS policy execution successful.
+2025-06-02 19:08:48 [Information] Executing endpoint '"MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)"'
+2025-06-02 19:08:48 [Information] Route matched with "{action = \"GenerateToken\", controller = \"Auth\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult GenerateToken(MedicalRecords.Domain.Models.UserLogin)" on controller "MedicalRecords.API.Controllers.AuthController" ("MedicalRecords").
+2025-06-02 19:08:48 [Information] Executing action method "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)" - Validation state: Valid
+2025-06-02 19:08:48 [Information] Executed action "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)" in 32.399ms
+2025-06-02 19:08:48 [Information] Executed endpoint '"MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)"'
+2025-06-02 19:08:48 [Error] An unhandled exception occurred.
+System.ArgumentOutOfRangeException: IDX10720: Unable to create KeyedHashAlgorithm for algorithm 'HS256', the key size must be greater than: '256' bits, key has '128' bits. (Parameter 'keyBytes')
+   at Microsoft.IdentityModel.Tokens.CryptoProviderFactory.ValidateKeySize(Byte[] keyBytes, String algorithm, Int32 expectedNumberOfBytes)
+   at Microsoft.IdentityModel.Tokens.CryptoProviderFactory.CreateKeyedHashAlgorithm(Byte[] keyBytes, String algorithm)
+   at Microsoft.IdentityModel.Tokens.SymmetricSignatureProvider.CreateKeyedHashAlgorithm()
+   at Microsoft.IdentityModel.Tokens.DisposableObjectPool`1.CreateInstance()
+   at Microsoft.IdentityModel.Tokens.DisposableObjectPool`1.Allocate()
+   at Microsoft.IdentityModel.Tokens.SymmetricSignatureProvider.GetKeyedHashAlgorithm(Byte[] keyBytes, String algorithm)
+   at Microsoft.IdentityModel.Tokens.SymmetricSignatureProvider.Sign(Byte[] input)
+   at Microsoft.IdentityModel.JsonWebTokens.JwtTokenUtilities.CreateEncodedSignature(String input, SigningCredentials signingCredentials)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.WriteToken(SecurityToken token)
+   at MedicalRecords.API.Controllers.AuthController.GenerateToken(UserLogin request) in /Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/API/Controllers/AuthController.cs:line 43
+   at lambda_method7(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at MedicalRecords.Middlewares.ExceptionHandlingMiddleware.Invoke(HttpContext context) in /Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/Middlewares/ExceptionHandlingMiddleware.cs:line 26
+2025-06-02 19:08:48 [Information] Request finished "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Auth/token""" - 500 null "application/json" 56.3184ms
+2025-06-02 19:09:24 [Information] Request starting "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Auth/token""" - "application/json" 51
+2025-06-02 19:09:24 [Information] CORS policy execution successful.
+2025-06-02 19:09:24 [Information] Executing endpoint '"MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)"'
+2025-06-02 19:09:24 [Information] Route matched with "{action = \"GenerateToken\", controller = \"Auth\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult GenerateToken(MedicalRecords.Domain.Models.UserLogin)" on controller "MedicalRecords.API.Controllers.AuthController" ("MedicalRecords").
+2025-06-02 19:09:24 [Information] Executing action method "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)" - Validation state: Valid
+2025-06-02 19:09:24 [Information] Executed action "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)" in 1.9029ms
+2025-06-02 19:09:24 [Information] Executed endpoint '"MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)"'
+2025-06-02 19:09:24 [Error] An unhandled exception occurred.
+System.ArgumentOutOfRangeException: IDX10720: Unable to create KeyedHashAlgorithm for algorithm 'HS256', the key size must be greater than: '256' bits, key has '128' bits. (Parameter 'keyBytes')
+   at Microsoft.IdentityModel.Tokens.CryptoProviderFactory.ValidateKeySize(Byte[] keyBytes, String algorithm, Int32 expectedNumberOfBytes)
+   at Microsoft.IdentityModel.Tokens.CryptoProviderFactory.CreateKeyedHashAlgorithm(Byte[] keyBytes, String algorithm)
+   at Microsoft.IdentityModel.Tokens.SymmetricSignatureProvider.CreateKeyedHashAlgorithm()
+   at Microsoft.IdentityModel.Tokens.DisposableObjectPool`1.CreateInstance()
+   at Microsoft.IdentityModel.Tokens.DisposableObjectPool`1.Allocate()
+   at Microsoft.IdentityModel.Tokens.SymmetricSignatureProvider.GetKeyedHashAlgorithm(Byte[] keyBytes, String algorithm)
+   at Microsoft.IdentityModel.Tokens.SymmetricSignatureProvider.Sign(Byte[] input)
+   at Microsoft.IdentityModel.JsonWebTokens.JwtTokenUtilities.CreateEncodedSignature(String input, SigningCredentials signingCredentials)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.WriteToken(SecurityToken token)
+   at MedicalRecords.API.Controllers.AuthController.GenerateToken(UserLogin request) in /Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/API/Controllers/AuthController.cs:line 43
+   at lambda_method7(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at MedicalRecords.Middlewares.ExceptionHandlingMiddleware.Invoke(HttpContext context) in /Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/Middlewares/ExceptionHandlingMiddleware.cs:line 26
+2025-06-02 19:09:24 [Information] Request finished "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Auth/token""" - 500 null "application/json" 8.3162ms
+2025-06-02 22:07:16 [Information] Application is shutting down...
+2025-06-02 22:07:25 [Information] User profile is available. Using '"/Users/soaadabdelaziz/.aspnet/DataProtection-Keys"' as key repository; keys will not be encrypted at rest.
+2025-06-02 22:07:25 [Warning] The WebRootPath was not found: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/wwwroot". Static files may be unavailable.
+2025-06-02 22:07:25 [Information] Now listening on: "http://localhost:5169"
+2025-06-02 22:07:25 [Information] Application started. Press Ctrl+C to shut down.
+2025-06-02 22:07:25 [Information] Hosting environment: "Development"
+2025-06-02 22:07:25 [Information] Content root path: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords"
+2025-06-02 22:07:26 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - null null
+2025-06-02 22:07:26 [Warning] Failed to determine the https port for redirect.
+2025-06-02 22:07:26 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - 404 0 null 37.1255ms
+2025-06-02 22:07:26 [Information] Request reached the end of the middleware pipeline without being handled by application code. Request path: "GET" "http"://"localhost:5169""""/", Response status code: 404
+2025-06-02 22:07:33 [Information] Request starting "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Auth/token""" - "application/json" 51
+2025-06-02 22:07:33 [Information] CORS policy execution successful.
+2025-06-02 22:07:33 [Information] Executing endpoint '"MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)"'
+2025-06-02 22:07:33 [Information] Route matched with "{action = \"GenerateToken\", controller = \"Auth\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult GenerateToken(MedicalRecords.Domain.Models.UserLogin)" on controller "MedicalRecords.API.Controllers.AuthController" ("MedicalRecords").
+2025-06-02 22:07:33 [Information] Executing action method "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)" - Validation state: Valid
+2025-06-02 22:07:33 [Information] Executed action "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)" in 36.6385ms
+2025-06-02 22:07:33 [Information] Executed endpoint '"MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)"'
+2025-06-02 22:07:33 [Error] An unhandled exception occurred.
+System.ArgumentOutOfRangeException: IDX10720: Unable to create KeyedHashAlgorithm for algorithm 'HS256', the key size must be greater than: '256' bits, key has '128' bits. (Parameter 'keyBytes')
+   at Microsoft.IdentityModel.Tokens.CryptoProviderFactory.ValidateKeySize(Byte[] keyBytes, String algorithm, Int32 expectedNumberOfBytes)
+   at Microsoft.IdentityModel.Tokens.CryptoProviderFactory.CreateKeyedHashAlgorithm(Byte[] keyBytes, String algorithm)
+   at Microsoft.IdentityModel.Tokens.SymmetricSignatureProvider.CreateKeyedHashAlgorithm()
+   at Microsoft.IdentityModel.Tokens.DisposableObjectPool`1.CreateInstance()
+   at Microsoft.IdentityModel.Tokens.DisposableObjectPool`1.Allocate()
+   at Microsoft.IdentityModel.Tokens.SymmetricSignatureProvider.GetKeyedHashAlgorithm(Byte[] keyBytes, String algorithm)
+   at Microsoft.IdentityModel.Tokens.SymmetricSignatureProvider.Sign(Byte[] input)
+   at Microsoft.IdentityModel.JsonWebTokens.JwtTokenUtilities.CreateEncodedSignature(String input, SigningCredentials signingCredentials)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.WriteToken(SecurityToken token)
+   at MedicalRecords.API.Controllers.AuthController.GenerateToken(UserLogin request) in /Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/API/Controllers/AuthController.cs:line 43
+   at lambda_method7(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at MedicalRecords.Middlewares.ExceptionHandlingMiddleware.Invoke(HttpContext context) in /Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/Middlewares/ExceptionHandlingMiddleware.cs:line 26
+2025-06-02 22:07:33 [Information] Request finished "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Auth/token""" - 500 null "application/json" 68.7866ms
+2025-06-02 22:07:33 [Information] Request starting "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Auth/token""" - "application/json" 51
+2025-06-02 22:07:33 [Information] CORS policy execution successful.
+2025-06-02 22:07:33 [Information] Executing endpoint '"MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)"'
+2025-06-02 22:07:33 [Information] Route matched with "{action = \"GenerateToken\", controller = \"Auth\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult GenerateToken(MedicalRecords.Domain.Models.UserLogin)" on controller "MedicalRecords.API.Controllers.AuthController" ("MedicalRecords").
+2025-06-02 22:07:33 [Information] Executing action method "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)" - Validation state: Valid
+2025-06-02 22:07:33 [Information] Executed action "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)" in 2.418ms
+2025-06-02 22:07:33 [Information] Executed endpoint '"MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)"'
+2025-06-02 22:07:33 [Error] An unhandled exception occurred.
+System.ArgumentOutOfRangeException: IDX10720: Unable to create KeyedHashAlgorithm for algorithm 'HS256', the key size must be greater than: '256' bits, key has '128' bits. (Parameter 'keyBytes')
+   at Microsoft.IdentityModel.Tokens.CryptoProviderFactory.ValidateKeySize(Byte[] keyBytes, String algorithm, Int32 expectedNumberOfBytes)
+   at Microsoft.IdentityModel.Tokens.CryptoProviderFactory.CreateKeyedHashAlgorithm(Byte[] keyBytes, String algorithm)
+   at Microsoft.IdentityModel.Tokens.SymmetricSignatureProvider.CreateKeyedHashAlgorithm()
+   at Microsoft.IdentityModel.Tokens.DisposableObjectPool`1.CreateInstance()
+   at Microsoft.IdentityModel.Tokens.DisposableObjectPool`1.Allocate()
+   at Microsoft.IdentityModel.Tokens.SymmetricSignatureProvider.GetKeyedHashAlgorithm(Byte[] keyBytes, String algorithm)
+   at Microsoft.IdentityModel.Tokens.SymmetricSignatureProvider.Sign(Byte[] input)
+   at Microsoft.IdentityModel.JsonWebTokens.JwtTokenUtilities.CreateEncodedSignature(String input, SigningCredentials signingCredentials)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.WriteToken(SecurityToken token)
+   at MedicalRecords.API.Controllers.AuthController.GenerateToken(UserLogin request) in /Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/API/Controllers/AuthController.cs:line 43
+   at lambda_method7(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at MedicalRecords.Middlewares.ExceptionHandlingMiddleware.Invoke(HttpContext context) in /Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/Middlewares/ExceptionHandlingMiddleware.cs:line 26
+2025-06-02 22:07:33 [Information] Request finished "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Auth/token""" - 500 null "application/json" 9.0186ms
+2025-06-02 22:07:49 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/index.html""" - null null
+2025-06-02 22:07:49 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/index.html""" - 200 null "text/html;charset=utf-8" 43.5806ms
+2025-06-02 22:07:50 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/v1/swagger.json""" - null null
+2025-06-02 22:07:50 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/v1/swagger.json""" - 200 null "application/json;charset=utf-8" 52.1537ms
+2025-06-02 22:08:07 [Information] Request starting "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Auth/token""" - "application/json" 51
+2025-06-02 22:08:07 [Information] CORS policy execution successful.
+2025-06-02 22:08:07 [Information] Executing endpoint '"MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)"'
+2025-06-02 22:08:07 [Information] Route matched with "{action = \"GenerateToken\", controller = \"Auth\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult GenerateToken(MedicalRecords.Domain.Models.UserLogin)" on controller "MedicalRecords.API.Controllers.AuthController" ("MedicalRecords").
+2025-06-02 22:08:07 [Information] Executing action method "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)" - Validation state: Valid
+2025-06-02 22:08:07 [Information] Executed action "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)" in 1.6208ms
+2025-06-02 22:08:07 [Information] Executed endpoint '"MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)"'
+2025-06-02 22:08:07 [Error] An unhandled exception occurred.
+System.ArgumentOutOfRangeException: IDX10720: Unable to create KeyedHashAlgorithm for algorithm 'HS256', the key size must be greater than: '256' bits, key has '128' bits. (Parameter 'keyBytes')
+   at Microsoft.IdentityModel.Tokens.CryptoProviderFactory.ValidateKeySize(Byte[] keyBytes, String algorithm, Int32 expectedNumberOfBytes)
+   at Microsoft.IdentityModel.Tokens.CryptoProviderFactory.CreateKeyedHashAlgorithm(Byte[] keyBytes, String algorithm)
+   at Microsoft.IdentityModel.Tokens.SymmetricSignatureProvider.CreateKeyedHashAlgorithm()
+   at Microsoft.IdentityModel.Tokens.DisposableObjectPool`1.CreateInstance()
+   at Microsoft.IdentityModel.Tokens.DisposableObjectPool`1.Allocate()
+   at Microsoft.IdentityModel.Tokens.SymmetricSignatureProvider.GetKeyedHashAlgorithm(Byte[] keyBytes, String algorithm)
+   at Microsoft.IdentityModel.Tokens.SymmetricSignatureProvider.Sign(Byte[] input)
+   at Microsoft.IdentityModel.JsonWebTokens.JwtTokenUtilities.CreateEncodedSignature(String input, SigningCredentials signingCredentials)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.WriteToken(SecurityToken token)
+   at MedicalRecords.API.Controllers.AuthController.GenerateToken(UserLogin request) in /Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/API/Controllers/AuthController.cs:line 43
+   at lambda_method7(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at MedicalRecords.Middlewares.ExceptionHandlingMiddleware.Invoke(HttpContext context) in /Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/Middlewares/ExceptionHandlingMiddleware.cs:line 26
+2025-06-02 22:08:07 [Information] Request finished "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Auth/token""" - 500 null "application/json" 3.529ms
+2025-06-02 22:08:09 [Information] Request starting "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Auth/token""" - "application/json" 51
+2025-06-02 22:08:09 [Information] CORS policy execution successful.
+2025-06-02 22:08:09 [Information] Executing endpoint '"MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)"'
+2025-06-02 22:08:09 [Information] Route matched with "{action = \"GenerateToken\", controller = \"Auth\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult GenerateToken(MedicalRecords.Domain.Models.UserLogin)" on controller "MedicalRecords.API.Controllers.AuthController" ("MedicalRecords").
+2025-06-02 22:08:09 [Information] Executing action method "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)" - Validation state: Valid
+2025-06-02 22:08:09 [Information] Executed action "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)" in 1.0192ms
+2025-06-02 22:08:09 [Information] Executed endpoint '"MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)"'
+2025-06-02 22:08:09 [Error] An unhandled exception occurred.
+System.ArgumentOutOfRangeException: IDX10720: Unable to create KeyedHashAlgorithm for algorithm 'HS256', the key size must be greater than: '256' bits, key has '128' bits. (Parameter 'keyBytes')
+   at Microsoft.IdentityModel.Tokens.CryptoProviderFactory.ValidateKeySize(Byte[] keyBytes, String algorithm, Int32 expectedNumberOfBytes)
+   at Microsoft.IdentityModel.Tokens.CryptoProviderFactory.CreateKeyedHashAlgorithm(Byte[] keyBytes, String algorithm)
+   at Microsoft.IdentityModel.Tokens.SymmetricSignatureProvider.CreateKeyedHashAlgorithm()
+   at Microsoft.IdentityModel.Tokens.DisposableObjectPool`1.CreateInstance()
+   at Microsoft.IdentityModel.Tokens.DisposableObjectPool`1.Allocate()
+   at Microsoft.IdentityModel.Tokens.SymmetricSignatureProvider.GetKeyedHashAlgorithm(Byte[] keyBytes, String algorithm)
+   at Microsoft.IdentityModel.Tokens.SymmetricSignatureProvider.Sign(Byte[] input)
+   at Microsoft.IdentityModel.JsonWebTokens.JwtTokenUtilities.CreateEncodedSignature(String input, SigningCredentials signingCredentials)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.WriteToken(SecurityToken token)
+   at MedicalRecords.API.Controllers.AuthController.GenerateToken(UserLogin request) in /Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/API/Controllers/AuthController.cs:line 43
+   at lambda_method7(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at MedicalRecords.Middlewares.ExceptionHandlingMiddleware.Invoke(HttpContext context) in /Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/Middlewares/ExceptionHandlingMiddleware.cs:line 26
+2025-06-02 22:08:09 [Information] Request finished "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Auth/token""" - 500 null "application/json" 2.4512ms
+2025-06-02 22:10:28 [Information] Application is shutting down...
+2025-06-02 22:10:31 [Information] User profile is available. Using '"/Users/soaadabdelaziz/.aspnet/DataProtection-Keys"' as key repository; keys will not be encrypted at rest.
+2025-06-02 22:10:31 [Warning] The WebRootPath was not found: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/wwwroot". Static files may be unavailable.
+2025-06-02 22:10:31 [Information] Now listening on: "http://localhost:5169"
+2025-06-02 22:10:31 [Information] Application started. Press Ctrl+C to shut down.
+2025-06-02 22:10:31 [Information] Hosting environment: "Development"
+2025-06-02 22:10:31 [Information] Content root path: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords"
+2025-06-02 22:10:31 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - null null
+2025-06-02 22:10:31 [Warning] Failed to determine the https port for redirect.
+2025-06-02 22:10:31 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - 404 0 null 66.3153ms
+2025-06-02 22:10:31 [Information] Request reached the end of the middleware pipeline without being handled by application code. Request path: "GET" "http"://"localhost:5169""""/", Response status code: 404
+2025-06-02 22:10:35 [Information] Request starting "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Auth/token""" - "application/json" 51
+2025-06-02 22:10:35 [Information] CORS policy execution successful.
+2025-06-02 22:10:35 [Information] Executing endpoint '"MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)"'
+2025-06-02 22:10:35 [Information] Route matched with "{action = \"GenerateToken\", controller = \"Auth\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult GenerateToken(MedicalRecords.Domain.Models.UserLogin)" on controller "MedicalRecords.API.Controllers.AuthController" ("MedicalRecords").
+2025-06-02 22:10:35 [Information] Executing action method "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)" - Validation state: Valid
+2025-06-02 22:10:36 [Information] Executed action method "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 13.6686ms.
+2025-06-02 22:10:36 [Information] Executing "OkObjectResult", writing value of type '"<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]"'.
+2025-06-02 22:10:36 [Information] Executed action "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)" in 45.9904ms
+2025-06-02 22:10:36 [Information] Executed endpoint '"MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)"'
+2025-06-02 22:10:36 [Information] Request finished "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Auth/token""" - 200 null "application/json; charset=utf-8" 66.4316ms
+2025-06-02 22:11:20 [Information] Application is shutting down...
+2025-06-02 22:11:24 [Information] User profile is available. Using '"/Users/soaadabdelaziz/.aspnet/DataProtection-Keys"' as key repository; keys will not be encrypted at rest.
+2025-06-02 22:11:24 [Warning] The WebRootPath was not found: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/wwwroot". Static files may be unavailable.
+2025-06-02 22:11:24 [Information] Now listening on: "http://localhost:5169"
+2025-06-02 22:11:24 [Information] Application started. Press Ctrl+C to shut down.
+2025-06-02 22:11:24 [Information] Hosting environment: "Development"
+2025-06-02 22:11:24 [Information] Content root path: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords"
+2025-06-02 22:11:25 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - null null
+2025-06-02 22:11:25 [Warning] Failed to determine the https port for redirect.
+2025-06-02 22:11:25 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - 404 0 null 52.5416ms
+2025-06-02 22:11:25 [Information] Request reached the end of the middleware pipeline without being handled by application code. Request path: "GET" "http"://"localhost:5169""""/", Response status code: 404
+2025-06-02 22:11:47 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-02 22:11:47 [Information] Authorization failed. "These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user."
+2025-06-02 22:11:47 [Information] AuthenticationScheme: "Bearer" was challenged.
+2025-06-02 22:11:47 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 401 0 null 15.6176ms
+2025-06-02 22:14:46 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-02 22:14:46 [Information] Authorization failed. "These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user."
+2025-06-02 22:14:46 [Information] AuthenticationScheme: "Bearer" was challenged.
+2025-06-02 22:14:46 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 401 0 null 4.8146ms
+2025-06-02 22:17:17 [Information] Application is shutting down...
+2025-06-02 22:17:21 [Information] User profile is available. Using '"/Users/soaadabdelaziz/.aspnet/DataProtection-Keys"' as key repository; keys will not be encrypted at rest.
+2025-06-02 22:17:21 [Warning] The WebRootPath was not found: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/wwwroot". Static files may be unavailable.
+2025-06-02 22:17:21 [Information] Now listening on: "http://localhost:5169"
+2025-06-02 22:17:21 [Information] Application started. Press Ctrl+C to shut down.
+2025-06-02 22:17:21 [Information] Hosting environment: "Development"
+2025-06-02 22:17:21 [Information] Content root path: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords"
+2025-06-02 22:17:22 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - null null
+2025-06-02 22:17:22 [Warning] Failed to determine the https port for redirect.
+2025-06-02 22:17:22 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - 404 0 null 48.7146ms
+2025-06-02 22:17:22 [Information] Request reached the end of the middleware pipeline without being handled by application code. Request path: "GET" "http"://"localhost:5169""""/", Response status code: 404
+2025-06-02 22:17:28 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/index.html""" - null null
+2025-06-02 22:17:28 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/index.html""" - 200 null "text/html;charset=utf-8" 45.558ms
+2025-06-02 22:17:29 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/v1/swagger.json""" - null null
+2025-06-02 22:17:29 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/v1/swagger.json""" - 200 null "application/json;charset=utf-8" 45.0667ms
+2025-06-02 22:18:49 [Information] Request starting "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Auth/token""" - "application/json" 51
+2025-06-02 22:18:49 [Information] CORS policy execution successful.
+2025-06-02 22:18:49 [Information] Executing endpoint '"MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)"'
+2025-06-02 22:18:49 [Information] Route matched with "{action = \"GenerateToken\", controller = \"Auth\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult GenerateToken(MedicalRecords.Domain.Models.UserLogin)" on controller "MedicalRecords.API.Controllers.AuthController" ("MedicalRecords").
+2025-06-02 22:18:49 [Information] Executing action method "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)" - Validation state: Valid
+2025-06-02 22:18:49 [Information] Executed action method "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 14.5154ms.
+2025-06-02 22:18:49 [Information] Executing "OkObjectResult", writing value of type '"<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]"'.
+2025-06-02 22:18:49 [Information] Executed action "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)" in 43.4524ms
+2025-06-02 22:18:49 [Information] Executed endpoint '"MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)"'
+2025-06-02 22:18:49 [Information] Request finished "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Auth/token""" - 200 null "application/json; charset=utf-8" 60.1782ms
+2025-06-02 22:20:04 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-02 22:20:04 [Information] Authorization failed. "These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user."
+2025-06-02 22:20:04 [Information] AuthenticationScheme: "Bearer" was challenged.
+2025-06-02 22:20:04 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 401 0 null 10.0113ms
+2025-06-02 22:34:26 [Information] Application is shutting down...
+2025-06-02 22:58:33 [Information] User profile is available. Using '"/Users/soaadabdelaziz/.aspnet/DataProtection-Keys"' as key repository; keys will not be encrypted at rest.
+2025-06-02 22:58:33 [Warning] The WebRootPath was not found: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/wwwroot". Static files may be unavailable.
+2025-06-02 22:58:33 [Information] Now listening on: "http://localhost:5169"
+2025-06-02 22:58:33 [Information] Application started. Press Ctrl+C to shut down.
+2025-06-02 22:58:33 [Information] Hosting environment: "Development"
+2025-06-02 22:58:33 [Information] Content root path: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords"
+2025-06-02 22:58:33 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - null null
+2025-06-02 22:58:33 [Warning] Failed to determine the https port for redirect.
+2025-06-02 22:58:33 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - 404 0 null 44.201ms
+2025-06-02 22:58:33 [Information] Request reached the end of the middleware pipeline without being handled by application code. Request path: "GET" "http"://"localhost:5169""""/", Response status code: 404
+2025-06-02 23:26:53 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/index.html""" - null null
+2025-06-02 23:26:53 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/index.html""" - 200 null "text/html;charset=utf-8" 48.1177ms
+2025-06-02 23:26:53 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/v1/swagger.json""" - null null
+2025-06-02 23:26:53 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/v1/swagger.json""" - 200 null "application/json;charset=utf-8" 51.4705ms
+2025-06-02 23:45:54 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-02 23:45:54 [Information] Authorization failed. "These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user."
+2025-06-02 23:45:54 [Information] AuthenticationScheme: "Bearer" was challenged.
+2025-06-02 23:45:54 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 401 0 null 14.309ms
+2025-06-02 23:51:27 [Information] Request starting "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Auth/token""" - "application/json" 51
+2025-06-02 23:51:27 [Information] CORS policy execution successful.
+2025-06-02 23:51:27 [Information] Executing endpoint '"MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)"'
+2025-06-02 23:51:27 [Information] Route matched with "{action = \"GenerateToken\", controller = \"Auth\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult GenerateToken(MedicalRecords.Domain.Models.UserLogin)" on controller "MedicalRecords.API.Controllers.AuthController" ("MedicalRecords").
+2025-06-02 23:51:27 [Information] Executing action method "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)" - Validation state: Valid
+2025-06-02 23:51:27 [Information] Executed action method "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 15.2487ms.
+2025-06-02 23:51:27 [Information] Executing "OkObjectResult", writing value of type '"<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]"'.
+2025-06-02 23:51:27 [Information] Executed action "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)" in 43.6252ms
+2025-06-02 23:51:27 [Information] Executed endpoint '"MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)"'
+2025-06-02 23:51:27 [Information] Request finished "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Auth/token""" - 200 null "application/json; charset=utf-8" 62.5327ms
+2025-06-02 23:53:24 [Information] Application is shutting down...
+2025-06-02 23:53:26 [Information] User profile is available. Using '"/Users/soaadabdelaziz/.aspnet/DataProtection-Keys"' as key repository; keys will not be encrypted at rest.
+2025-06-02 23:53:26 [Warning] The WebRootPath was not found: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords/wwwroot". Static files may be unavailable.
+2025-06-02 23:53:26 [Information] Now listening on: "http://localhost:5169"
+2025-06-02 23:53:26 [Information] Application started. Press Ctrl+C to shut down.
+2025-06-02 23:53:26 [Information] Hosting environment: "Development"
+2025-06-02 23:53:26 [Information] Content root path: "/Users/soaadabdelaziz/RiderProjects/MedicalRecords/MedicalRecords"
+2025-06-02 23:53:27 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - null null
+2025-06-02 23:53:27 [Warning] Failed to determine the https port for redirect.
+2025-06-02 23:53:27 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/""" - 404 0 null 53.5768ms
+2025-06-02 23:53:27 [Information] Request reached the end of the middleware pipeline without being handled by application code. Request path: "GET" "http"://"localhost:5169""""/", Response status code: 404
+2025-06-02 23:53:33 [Information] Request starting "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Auth/token""" - "application/json" 51
+2025-06-02 23:53:33 [Information] CORS policy execution successful.
+2025-06-02 23:53:33 [Information] Executing endpoint '"MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)"'
+2025-06-02 23:53:33 [Information] Route matched with "{action = \"GenerateToken\", controller = \"Auth\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult GenerateToken(MedicalRecords.Domain.Models.UserLogin)" on controller "MedicalRecords.API.Controllers.AuthController" ("MedicalRecords").
+2025-06-02 23:53:33 [Information] Executing action method "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)" - Validation state: Valid
+2025-06-02 23:53:33 [Information] Executed action method "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 12.9417ms.
+2025-06-02 23:53:33 [Information] Executing "OkObjectResult", writing value of type '"<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]"'.
+2025-06-02 23:53:33 [Information] Executed action "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)" in 40.302ms
+2025-06-02 23:53:33 [Information] Executed endpoint '"MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)"'
+2025-06-02 23:53:33 [Information] Request finished "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Auth/token""" - 200 null "application/json; charset=utf-8" 60.4434ms
+2025-06-02 23:53:35 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/index.html""" - null null
+2025-06-02 23:53:35 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/index.html""" - 200 null "text/html;charset=utf-8" 55.6887ms
+2025-06-02 23:53:35 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/v1/swagger.json""" - null null
+2025-06-02 23:53:35 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/swagger/v1/swagger.json""" - 200 null "application/json;charset=utf-8" 54.3901ms
+2025-06-02 23:53:50 [Information] Request starting "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Auth/token""" - "application/json" 51
+2025-06-02 23:53:50 [Information] CORS policy execution successful.
+2025-06-02 23:53:50 [Information] Executing endpoint '"MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)"'
+2025-06-02 23:53:50 [Information] Route matched with "{action = \"GenerateToken\", controller = \"Auth\"}". Executing controller action with signature "Microsoft.AspNetCore.Mvc.IActionResult GenerateToken(MedicalRecords.Domain.Models.UserLogin)" on controller "MedicalRecords.API.Controllers.AuthController" ("MedicalRecords").
+2025-06-02 23:53:50 [Information] Executing action method "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)" - Validation state: Valid
+2025-06-02 23:53:50 [Information] Executed action method "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)", returned result "Microsoft.AspNetCore.Mvc.OkObjectResult" in 0.4758ms.
+2025-06-02 23:53:50 [Information] Executing "OkObjectResult", writing value of type '"<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]"'.
+2025-06-02 23:53:50 [Information] Executed action "MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)" in 2.1177ms
+2025-06-02 23:53:50 [Information] Executed endpoint '"MedicalRecords.API.Controllers.AuthController.GenerateToken (MedicalRecords)"'
+2025-06-02 23:53:50 [Information] Request finished "HTTP/1.1" "POST" "http"://"localhost:5169""""/api/Auth/token""" - 200 null "application/json; charset=utf-8" 6.288ms
+2025-06-02 23:54:23 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - null null
+2025-06-02 23:54:23 [Information] Authorization failed. "These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user."
+2025-06-02 23:54:23 [Information] AuthenticationScheme: "Bearer" was challenged.
+2025-06-02 23:54:23 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5169""""/api/Patients""" - 401 0 null 8.4007ms
